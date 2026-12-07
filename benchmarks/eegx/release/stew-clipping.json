@@ -1,0 +1,422 @@
+{
+    "excluded_with_grad": [
+        "Norm.bias",
+        "Norm.weight",
+        "Norm2.bias",
+        "Norm2.weight",
+        "predict_head.bias",
+        "predict_head.weight"
+    ],
+    "batches": [
+        {
+            "actual": 2.023129940032959,
+            "current_batch_only": 2.023129940032959,
+            "limit": 4.0
+        },
+        {
+            "actual": 2.5113096237182617,
+            "current_batch_only": 1.85327334426775,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.201479196548462,
+            "current_batch_only": 1.7641661856780773,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.654632806777954,
+            "current_batch_only": 1.2860416428855623,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.9954025745391846,
+            "current_batch_only": 0.8747621020795768,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.380951881408691,
+            "current_batch_only": 0.8560454967477444,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.448437690734863,
+            "current_batch_only": 0.9469080157403819,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.390956401824951,
+            "current_batch_only": 0.8897055570722077,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.245443820953369,
+            "current_batch_only": 0.6415102350448058,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.252562046051025,
+            "current_batch_only": 0.6202326948301636,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.2342448234558105,
+            "current_batch_only": 0.9455443031071467,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.19997501373291,
+            "current_batch_only": 0.7397068238160259,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.1980414390563965,
+            "current_batch_only": 0.519370883782579,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.1409735679626465,
+            "current_batch_only": 0.35924313465072766,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.221675872802734,
+            "current_batch_only": 0.6839545593781575,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.165777206420898,
+            "current_batch_only": 0.5076564559743342,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.337177753448486,
+            "current_batch_only": 1.4056847529173029,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.246513366699219,
+            "current_batch_only": 1.5236697793390048,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.96890926361084,
+            "current_batch_only": 0.4811487904879619,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.323391914367676,
+            "current_batch_only": 1.1929610627453677,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.201828956604004,
+            "current_batch_only": 0.7800739915311194,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.184727668762207,
+            "current_batch_only": 1.236986308771146,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.480057239532471,
+            "current_batch_only": 2.193884345422665,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.6946396827697754,
+            "current_batch_only": 0.6559331833663324,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.8342134952545166,
+            "current_batch_only": 0.4887721221167564,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.9836251735687256,
+            "current_batch_only": 0.5420705553235277,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.184782981872559,
+            "current_batch_only": 1.1176498266101784,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.065001487731934,
+            "current_batch_only": 0.9316020354907669,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.5634765625,
+            "current_batch_only": 2.468922356809367,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.8851022720336914,
+            "current_batch_only": 1.6731083107761935,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.6301801204681396,
+            "current_batch_only": 0.9234997778706306,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.697802782058716,
+            "current_batch_only": 0.838733064041192,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.7989883422851562,
+            "current_batch_only": 1.0875638630660647,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.9110867977142334,
+            "current_batch_only": 1.2162565134657193,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.910473346710205,
+            "current_batch_only": 0.6398079570988816,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.942185401916504,
+            "current_batch_only": 0.45440051143011045,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.212709903717041,
+            "current_batch_only": 1.3434700526831969,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.9595444202423096,
+            "current_batch_only": 0.8560740589598033,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.287048816680908,
+            "current_batch_only": 1.8758389052022253,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.8582069873809814,
+            "current_batch_only": 1.0275986609758314,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.7920432090759277,
+            "current_batch_only": 0.5645938318492664,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.8843321800231934,
+            "current_batch_only": 0.8880813555521775,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.898052930831909,
+            "current_batch_only": 0.5515129104927735,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.075473308563232,
+            "current_batch_only": 1.2254069374850345,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.877720355987549,
+            "current_batch_only": 0.5709985291445587,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.057528018951416,
+            "current_batch_only": 1.1967047674586904,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.149115085601807,
+            "current_batch_only": 1.5056304272039862,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.9358110427856445,
+            "current_batch_only": 0.4828496855488211,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.234550952911377,
+            "current_batch_only": 1.4082928186944554,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.947580099105835,
+            "current_batch_only": 0.9582846287379944,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.9368410110473633,
+            "current_batch_only": 0.6481595178830502,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.110283374786377,
+            "current_batch_only": 1.1282637553911572,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.002119064331055,
+            "current_batch_only": 0.6640394638460603,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.0733418464660645,
+            "current_batch_only": 0.8418435310880515,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.551365375518799,
+            "current_batch_only": 2.3364534725574915,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.065070152282715,
+            "current_batch_only": 1.8350995769329188,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.7983381748199463,
+            "current_batch_only": 1.4479702900996059,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.518951416015625,
+            "current_batch_only": 3.0240589754685585,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.4637792110443115,
+            "current_batch_only": 1.5175879944983068,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.144285202026367,
+            "current_batch_only": 0.5389481752169508,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.4786999225616455,
+            "current_batch_only": 1.5565666329283123,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.9383809566497803,
+            "current_batch_only": 2.2854553107776114,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.441201686859131,
+            "current_batch_only": 0.6961525845947192,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.853067636489868,
+            "current_batch_only": 1.7658153641652907,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.9407832622528076,
+            "current_batch_only": 1.7444536367115067,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.691070556640625,
+            "current_batch_only": 0.6702235013451617,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.8174996376037598,
+            "current_batch_only": 0.9252920502338663,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.017948627471924,
+            "current_batch_only": 1.559606532531559,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.062036991119385,
+            "current_batch_only": 1.5576388851032936,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.069686412811279,
+            "current_batch_only": 1.6365786304558814,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.85805606842041,
+            "current_batch_only": 0.5972298088472153,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.811823844909668,
+            "current_batch_only": 3.2222281925795015,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.516078472137451,
+            "current_batch_only": 1.5866253949506577,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.1350016593933105,
+            "current_batch_only": 2.40893977747656,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.3901479244232178,
+            "current_batch_only": 0.7664652466533257,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.7212178707122803,
+            "current_batch_only": 1.8810751990776533,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.848494529724121,
+            "current_batch_only": 3.741673104174187,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.665351629257202,
+            "current_batch_only": 2.2280149086074754,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.212026357650757,
+            "current_batch_only": 0.6820222893859682,
+            "limit": 4.0
+        },
+        {
+            "actual": 3.895548105239868,
+            "current_batch_only": 2.533679829213708,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.492084980010986,
+            "current_batch_only": 3.441055260124179,
+            "limit": 4.0
+        },
+        {
+            "actual": 4.710323810577393,
+            "current_batch_only": 3.6870908123054096,
+            "limit": 4.0
+        }
+    ]
+}

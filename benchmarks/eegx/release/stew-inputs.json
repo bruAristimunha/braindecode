@@ -1,0 +1,617 @@
+{
+    "test_subjects": [
+        8,
+        11,
+        14,
+        17,
+        20,
+        27,
+        28,
+        30,
+        35,
+        39,
+        41,
+        43
+    ],
+    "training_spectra": {
+        "recordings": 72,
+        "bands_hz": [
+            [
+                0,
+                0.5
+            ],
+            [
+                0.5,
+                1
+            ],
+            [
+                1,
+                35
+            ],
+            [
+                35,
+                40
+            ],
+            [
+                40,
+                45
+            ],
+            [
+                45,
+                50
+            ]
+        ],
+        "median_amplitude_ratio_and_coherence": [
+            [
+                0.14354628943037073,
+                0.09371163234108872
+            ],
+            [
+                0.9886139891214908,
+                0.9975026552060571
+            ],
+            [
+                1.00026759731864,
+                0.9999999901974936
+            ],
+            [
+                0.9687207185482689,
+                0.9999971678309223
+            ],
+            [
+                0.28482933949730044,
+                0.9975207811996429
+            ],
+            [
+                0.0001621608822098566,
+                0.9072996261349959
+            ]
+        ]
+    },
+    "minimum_recording_median_first_difference_r": 0.9492148202516841,
+    "changed_rating_labels": 594,
+    "condition_labels": {
+        "supplied": {
+            "windows": 7128,
+            "confusion": [
+                [
+                    1465,
+                    2099
+                ],
+                [
+                    106,
+                    3458
+                ]
+            ],
+            "accuracy": 0.6906565656565656,
+            "balanced_accuracy": 0.6906565656565656,
+            "auroc": 0.844588837936668,
+            "predictions_sha256": "0bee9a6ee9ff8b6c54f973584581eba9dae61b48c26b015cc0d97e3191e3d3ac"
+        },
+        "supplied_with_native_dc": {
+            "windows": 7128,
+            "confusion": [
+                [
+                    1460,
+                    2104
+                ],
+                [
+                    107,
+                    3457
+                ]
+            ],
+            "accuracy": 0.6898148148148148,
+            "balanced_accuracy": 0.6898148148148149,
+            "auroc": 0.8443840685820672,
+            "predictions_sha256": "4c59f78396a2c68faa878beec8f40d568d1c9c96142de581a65de33a3491a47a"
+        },
+        "supplied_with_native_below_1hz": {
+            "windows": 7128,
+            "confusion": [
+                [
+                    2131,
+                    1433
+                ],
+                [
+                    348,
+                    3216
+                ]
+            ],
+            "accuracy": 0.7501402918069585,
+            "balanced_accuracy": 0.7501402918069584,
+            "auroc": 0.8485099624502918,
+            "predictions_sha256": "178ef60d5f98e4ff1bb9f8d31602267f69cd38332f6e50e2eac19ff920e1b114"
+        },
+        "native_with_supplied_below_1hz": {
+            "windows": 7128,
+            "confusion": [
+                [
+                    1853,
+                    1711
+                ],
+                [
+                    172,
+                    3392
+                ]
+            ],
+            "accuracy": 0.7358305274971941,
+            "balanced_accuracy": 0.7358305274971941,
+            "auroc": 0.8517617879757797,
+            "predictions_sha256": "365102282e8cbbd64f45b69903fe573cb28b00b72195b97d3afca84ed50bf6eb"
+        },
+        "supplied_with_native_from_35hz": {
+            "windows": 7128,
+            "confusion": [
+                [
+                    1850,
+                    1714
+                ],
+                [
+                    172,
+                    3392
+                ]
+            ],
+            "accuracy": 0.7354096520763187,
+            "balanced_accuracy": 0.7354096520763187,
+            "auroc": 0.8517556866205389,
+            "predictions_sha256": "f3b556ecca31bb04d2aecca053429a8bb8a93b0b2a41727341df1d7cda784903"
+        },
+        "supplied_with_native_both_edges": {
+            "windows": 7128,
+            "confusion": [
+                [
+                    2553,
+                    1011
+                ],
+                [
+                    556,
+                    3008
+                ]
+            ],
+            "accuracy": 0.7801627384960719,
+            "balanced_accuracy": 0.7801627384960719,
+            "auroc": 0.8603668244988858,
+            "predictions_sha256": "b9e868ada88a2dcbcb9dbbfdf03fc35a66021abc12d91b678f65070a3d99f649"
+        },
+        "supplied_with_native_1_to_35hz": {
+            "windows": 7128,
+            "confusion": [
+                [
+                    1466,
+                    2098
+                ],
+                [
+                    105,
+                    3459
+                ]
+            ],
+            "accuracy": 0.6909371492704826,
+            "balanced_accuracy": 0.6909371492704827,
+            "auroc": 0.8446306814245459,
+            "predictions_sha256": "72bbfc3b653ad9776ba286acfab0865e406cb2ef7c51efb69d2352c03abe9d48"
+        },
+        "supplied_highpass": {
+            "windows": 7128,
+            "confusion": [
+                [
+                    1461,
+                    2103
+                ],
+                [
+                    106,
+                    3458
+                ]
+            ],
+            "accuracy": 0.6900953984287318,
+            "balanced_accuracy": 0.6900953984287317,
+            "auroc": 0.8445580556153882,
+            "predictions_sha256": "b33bb9c6430988f6004a099f40f86ffe59df34f3f8aa9f900d1e606af350bb23"
+        },
+        "supplied_lowpass": {
+            "windows": 7128,
+            "confusion": [
+                [
+                    1465,
+                    2099
+                ],
+                [
+                    106,
+                    3458
+                ]
+            ],
+            "accuracy": 0.6906565656565656,
+            "balanced_accuracy": 0.6906565656565656,
+            "auroc": 0.844580138585002,
+            "predictions_sha256": "0bee9a6ee9ff8b6c54f973584581eba9dae61b48c26b015cc0d97e3191e3d3ac"
+        },
+        "supplied_bandpass": {
+            "windows": 7128,
+            "confusion": [
+                [
+                    1459,
+                    2105
+                ],
+                [
+                    106,
+                    3458
+                ]
+            ],
+            "accuracy": 0.6898148148148148,
+            "balanced_accuracy": 0.6898148148148148,
+            "auroc": 0.8445513638064144,
+            "predictions_sha256": "863fe015bd152696c3fc1cc290b3c5e3c19722fc51c9cd3c39d7dbe06373711c"
+        },
+        "native_unfiltered_microvolts": {
+            "windows": 7128,
+            "confusion": [
+                [
+                    3564,
+                    0
+                ],
+                [
+                    3564,
+                    0
+                ]
+            ],
+            "accuracy": 0.5,
+            "balanced_accuracy": 0.5,
+            "auroc": 0.4399697105107692,
+            "predictions_sha256": "f6f2187dd3a9a497da88a4b3f094c4f7acf670ad765bf3bba7403cbdc57fc883"
+        },
+        "native_filter_microvolts": {
+            "windows": 7128,
+            "confusion": [
+                [
+                    2553,
+                    1011
+                ],
+                [
+                    561,
+                    3003
+                ]
+            ],
+            "accuracy": 0.7794612794612794,
+            "balanced_accuracy": 0.7794612794612794,
+            "auroc": 0.8603664308630639,
+            "predictions_sha256": "e7a49c414ed99624b07c3c718ed373a7c0a50cb79eaeb43d943a2c0032ba8140"
+        },
+        "native_filter_standardized_clipped": {
+            "windows": 7128,
+            "confusion": [
+                [
+                    2928,
+                    636
+                ],
+                [
+                    1171,
+                    2393
+                ]
+            ],
+            "accuracy": 0.7464927048260381,
+            "balanced_accuracy": 0.7464927048260381,
+            "auroc": 0.8378561695644562,
+            "predictions_sha256": "51d90ad3e1c9920469b0a52cd1f679d505a9c1815cd6a1a956c4a792a52deab9"
+        }
+    },
+    "condition_accuracy_by_subject": {
+        "8": {
+            "supplied": 0.6717171717171717,
+            "supplied_with_native_dc": 0.6734006734006734,
+            "supplied_with_native_below_1hz": 0.8434343434343434,
+            "native_with_supplied_below_1hz": 0.8097643097643098,
+            "supplied_with_native_from_35hz": 0.8080808080808081,
+            "supplied_with_native_both_edges": 0.8215488215488216,
+            "supplied_with_native_1_to_35hz": 0.6717171717171717,
+            "supplied_highpass": 0.6717171717171717,
+            "supplied_lowpass": 0.6717171717171717,
+            "supplied_bandpass": 0.6717171717171717,
+            "native_unfiltered_microvolts": 0.5,
+            "native_filter_microvolts": 0.8215488215488216,
+            "native_filter_standardized_clipped": 0.5959595959595959
+        },
+        "11": {
+            "supplied": 0.7895622895622896,
+            "supplied_with_native_dc": 0.7878787878787878,
+            "supplied_with_native_below_1hz": 0.7525252525252525,
+            "native_with_supplied_below_1hz": 0.8114478114478114,
+            "supplied_with_native_from_35hz": 0.8114478114478114,
+            "supplied_with_native_both_edges": 0.8282828282828283,
+            "supplied_with_native_1_to_35hz": 0.7895622895622896,
+            "supplied_highpass": 0.7895622895622896,
+            "supplied_lowpass": 0.7895622895622896,
+            "supplied_bandpass": 0.7895622895622896,
+            "native_unfiltered_microvolts": 0.5,
+            "native_filter_microvolts": 0.8282828282828283,
+            "native_filter_standardized_clipped": 0.82996632996633
+        },
+        "14": {
+            "supplied": 0.4898989898989899,
+            "supplied_with_native_dc": 0.4898989898989899,
+            "supplied_with_native_below_1hz": 0.5303030303030303,
+            "native_with_supplied_below_1hz": 0.48653198653198654,
+            "supplied_with_native_from_35hz": 0.48653198653198654,
+            "supplied_with_native_both_edges": 0.5185185185185185,
+            "supplied_with_native_1_to_35hz": 0.4898989898989899,
+            "supplied_highpass": 0.4898989898989899,
+            "supplied_lowpass": 0.4898989898989899,
+            "supplied_bandpass": 0.4898989898989899,
+            "native_unfiltered_microvolts": 0.5,
+            "native_filter_microvolts": 0.5185185185185185,
+            "native_filter_standardized_clipped": 0.5757575757575758
+        },
+        "17": {
+            "supplied": 0.7693602693602694,
+            "supplied_with_native_dc": 0.7727272727272727,
+            "supplied_with_native_below_1hz": 0.7542087542087542,
+            "native_with_supplied_below_1hz": 0.8265993265993266,
+            "supplied_with_native_from_35hz": 0.8249158249158249,
+            "supplied_with_native_both_edges": 0.8333333333333334,
+            "supplied_with_native_1_to_35hz": 0.7727272727272727,
+            "supplied_highpass": 0.7744107744107744,
+            "supplied_lowpass": 0.7693602693602694,
+            "supplied_bandpass": 0.7727272727272727,
+            "native_unfiltered_microvolts": 0.5,
+            "native_filter_microvolts": 0.8316498316498316,
+            "native_filter_standardized_clipped": 0.8282828282828283
+        },
+        "20": {
+            "supplied": 0.5505050505050505,
+            "supplied_with_native_dc": 0.5505050505050505,
+            "supplied_with_native_below_1hz": 0.6632996632996633,
+            "native_with_supplied_below_1hz": 0.5976430976430976,
+            "supplied_with_native_from_35hz": 0.5976430976430976,
+            "supplied_with_native_both_edges": 0.7390572390572391,
+            "supplied_with_native_1_to_35hz": 0.5505050505050505,
+            "supplied_highpass": 0.5505050505050505,
+            "supplied_lowpass": 0.5505050505050505,
+            "supplied_bandpass": 0.5505050505050505,
+            "native_unfiltered_microvolts": 0.5,
+            "native_filter_microvolts": 0.7390572390572391,
+            "native_filter_standardized_clipped": 0.7424242424242424
+        },
+        "27": {
+            "supplied": 0.7744107744107744,
+            "supplied_with_native_dc": 0.7693602693602694,
+            "supplied_with_native_below_1hz": 0.8451178451178452,
+            "native_with_supplied_below_1hz": 0.8434343434343434,
+            "supplied_with_native_from_35hz": 0.8417508417508418,
+            "supplied_with_native_both_edges": 0.8518518518518519,
+            "supplied_with_native_1_to_35hz": 0.7744107744107744,
+            "supplied_highpass": 0.7727272727272727,
+            "supplied_lowpass": 0.7744107744107744,
+            "supplied_bandpass": 0.7710437710437711,
+            "native_unfiltered_microvolts": 0.5,
+            "native_filter_microvolts": 0.8501683501683501,
+            "native_filter_standardized_clipped": 0.734006734006734
+        },
+        "28": {
+            "supplied": 0.5117845117845118,
+            "supplied_with_native_dc": 0.51010101010101,
+            "supplied_with_native_below_1hz": 0.5555555555555556,
+            "native_with_supplied_below_1hz": 0.5353535353535354,
+            "supplied_with_native_from_35hz": 0.5353535353535354,
+            "supplied_with_native_both_edges": 0.5656565656565656,
+            "supplied_with_native_1_to_35hz": 0.5134680134680135,
+            "supplied_highpass": 0.5117845117845118,
+            "supplied_lowpass": 0.5117845117845118,
+            "supplied_bandpass": 0.5117845117845118,
+            "native_unfiltered_microvolts": 0.5,
+            "native_filter_microvolts": 0.5622895622895623,
+            "native_filter_standardized_clipped": 0.6094276094276094
+        },
+        "30": {
+            "supplied": 0.9074074074074074,
+            "supplied_with_native_dc": 0.9074074074074074,
+            "supplied_with_native_below_1hz": 0.9158249158249159,
+            "native_with_supplied_below_1hz": 0.9276094276094277,
+            "supplied_with_native_from_35hz": 0.9276094276094277,
+            "supplied_with_native_both_edges": 0.9343434343434344,
+            "supplied_with_native_1_to_35hz": 0.9074074074074074,
+            "supplied_highpass": 0.9040404040404041,
+            "supplied_lowpass": 0.9074074074074074,
+            "supplied_bandpass": 0.9040404040404041,
+            "native_unfiltered_microvolts": 0.5,
+            "native_filter_microvolts": 0.9326599326599326,
+            "native_filter_standardized_clipped": 0.9393939393939394
+        },
+        "35": {
+            "supplied": 0.5942760942760943,
+            "supplied_with_native_dc": 0.5909090909090909,
+            "supplied_with_native_below_1hz": 0.6245791245791246,
+            "native_with_supplied_below_1hz": 0.6515151515151515,
+            "supplied_with_native_from_35hz": 0.6515151515151515,
+            "supplied_with_native_both_edges": 0.7457912457912458,
+            "supplied_with_native_1_to_35hz": 0.5942760942760943,
+            "supplied_highpass": 0.5942760942760943,
+            "supplied_lowpass": 0.5942760942760943,
+            "supplied_bandpass": 0.5942760942760943,
+            "native_unfiltered_microvolts": 0.5,
+            "native_filter_microvolts": 0.7457912457912458,
+            "native_filter_standardized_clipped": 0.5925925925925926
+        },
+        "39": {
+            "supplied": 0.5723905723905723,
+            "supplied_with_native_dc": 0.5723905723905723,
+            "supplied_with_native_below_1hz": 0.8367003367003367,
+            "native_with_supplied_below_1hz": 0.6279461279461279,
+            "supplied_with_native_from_35hz": 0.6279461279461279,
+            "supplied_with_native_both_edges": 0.8316498316498316,
+            "supplied_with_native_1_to_35hz": 0.5707070707070707,
+            "supplied_highpass": 0.569023569023569,
+            "supplied_lowpass": 0.5723905723905723,
+            "supplied_bandpass": 0.569023569023569,
+            "native_unfiltered_microvolts": 0.5,
+            "native_filter_microvolts": 0.8316498316498316,
+            "native_filter_standardized_clipped": 0.8047138047138047
+        },
+        "41": {
+            "supplied": 0.930976430976431,
+            "supplied_with_native_dc": 0.9326599326599326,
+            "supplied_with_native_below_1hz": 0.9494949494949495,
+            "native_with_supplied_below_1hz": 0.9444444444444444,
+            "supplied_with_native_from_35hz": 0.9444444444444444,
+            "supplied_with_native_both_edges": 0.9276094276094277,
+            "supplied_with_native_1_to_35hz": 0.930976430976431,
+            "supplied_highpass": 0.9326599326599326,
+            "supplied_lowpass": 0.930976430976431,
+            "supplied_bandpass": 0.9326599326599326,
+            "native_unfiltered_microvolts": 0.5,
+            "native_filter_microvolts": 0.9259259259259259,
+            "native_filter_standardized_clipped": 0.8804713804713805
+        },
+        "43": {
+            "supplied": 0.7255892255892256,
+            "supplied_with_native_dc": 0.7205387205387206,
+            "supplied_with_native_below_1hz": 0.7306397306397306,
+            "native_with_supplied_below_1hz": 0.7676767676767676,
+            "supplied_with_native_from_35hz": 0.7676767676767676,
+            "supplied_with_native_both_edges": 0.7643097643097643,
+            "supplied_with_native_1_to_35hz": 0.7255892255892256,
+            "supplied_highpass": 0.7205387205387206,
+            "supplied_lowpass": 0.7255892255892256,
+            "supplied_bandpass": 0.7205387205387206,
+            "native_unfiltered_microvolts": 0.5,
+            "native_filter_microvolts": 0.765993265993266,
+            "native_filter_standardized_clipped": 0.8249158249158249
+        }
+    },
+    "rating_above_four_on_supplied_eeg": {
+        "windows": 7128,
+        "confusion": [
+            [
+                1474,
+                2684
+            ],
+            [
+                97,
+                2873
+            ]
+        ],
+        "accuracy": 0.6098484848484849,
+        "balanced_accuracy": 0.6609187109187109,
+        "auroc": 0.8166672335022503,
+        "predictions_sha256": "0bee9a6ee9ff8b6c54f973584581eba9dae61b48c26b015cc0d97e3191e3d3ac"
+    },
+    "neuralbench_replay": {
+        "supplied": {
+            "windows": 7128,
+            "confusion": [
+                [
+                    1465,
+                    2099
+                ],
+                [
+                    106,
+                    3458
+                ]
+            ],
+            "sklearn": {
+                "acc": 0.6906565656565656,
+                "bal_acc": 0.6906565656565656,
+                "auroc": 0.844588837936668
+            },
+            "neuralbench": {
+                "47": {
+                    "acc": 0.6906565427780151,
+                    "bal_acc": 0.6906565427780151,
+                    "auroc": 0.8445888757705688
+                },
+                "256": {
+                    "acc": 0.6906565427780151,
+                    "bal_acc": 0.6906565427780151,
+                    "auroc": 0.8445888757705688
+                }
+            },
+            "sklearn_auroc_per_class_by_batch": {
+                "47": [
+                    0.8445889166638325,
+                    0.8445888379366681
+                ],
+                "256": [
+                    0.8445889166638325,
+                    0.8445888379366681
+                ]
+            }
+        },
+        "supplied_with_native_both_edges": {
+            "windows": 7128,
+            "confusion": [
+                [
+                    2553,
+                    1011
+                ],
+                [
+                    556,
+                    3008
+                ]
+            ],
+            "sklearn": {
+                "acc": 0.7801627384960719,
+                "bal_acc": 0.7801627384960719,
+                "auroc": 0.8603668244988858
+            },
+            "neuralbench": {
+                "47": {
+                    "acc": 0.7801627516746521,
+                    "bal_acc": 0.7801627516746521,
+                    "auroc": 0.8603667616844177
+                },
+                "256": {
+                    "acc": 0.7801627516746521,
+                    "bal_acc": 0.7801627516746521,
+                    "auroc": 0.8603667616844177
+                }
+            },
+            "sklearn_auroc_per_class_by_batch": {
+                "47": [
+                    0.8603667457717216,
+                    0.8603668244988858
+                ],
+                "256": [
+                    0.8603667457717216,
+                    0.8603668244988858
+                ]
+            }
+        },
+        "native_filter_microvolts": {
+            "windows": 7128,
+            "confusion": [
+                [
+                    2553,
+                    1011
+                ],
+                [
+                    561,
+                    3003
+                ]
+            ],
+            "sklearn": {
+                "acc": 0.7794612794612794,
+                "bal_acc": 0.7794612794612794,
+                "auroc": 0.8603664308630639
+            },
+            "neuralbench": {
+                "47": {
+                    "acc": 0.7794612646102905,
+                    "bal_acc": 0.7794612646102905,
+                    "auroc": 0.8603664636611938
+                },
+                "256": {
+                    "acc": 0.7794612646102905,
+                    "bal_acc": 0.7794612646102905,
+                    "auroc": 0.8603664636611938
+                }
+            },
+            "sklearn_auroc_per_class_by_batch": {
+                "47": [
+                    0.8603663914994816,
+                    0.8603664308630639
+                ],
+                "256": [
+                    0.8603663914994816,
+                    0.8603664308630639
+                ]
+            }
+        }
+    }
+}

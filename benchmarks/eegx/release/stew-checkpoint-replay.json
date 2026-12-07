@@ -1,0 +1,293 @@
+{
+    "torch": "1.9.1+cpu",
+    "models": {
+        "EEG-X": {
+            "observed": {
+                "windows": 5346,
+                "confusion": [
+                    [
+                        1901,
+                        772
+                    ],
+                    [
+                        280,
+                        2393
+                    ]
+                ],
+                "accuracy": 0.8032173587729143,
+                "loss": 0.5090606638076731,
+                "precision": 0.8138503360561158,
+                "AUROC": 0.8837934568699004,
+                "AUPRC": 0.8515311526472952
+            },
+            "archive": {
+                "confusion": [
+                    [
+                        1901,
+                        772
+                    ],
+                    [
+                        280,
+                        2393
+                    ]
+                ],
+                "loss": 0.509060732309532,
+                "accuracy": 0.8032173587729143,
+                "precision": 0.8138503360561158,
+                "AUROC": 0.8837934568699004,
+                "AUPRC": 0.8515311571950167
+            },
+            "same_counts": true,
+            "absolute_error": {
+                "loss": 6.850185885198812e-08,
+                "accuracy": 0.0,
+                "precision": 0.0,
+                "AUROC": 0.0,
+                "AUPRC": 4.5477215326883424e-09
+            },
+            "physical_position_control": {
+                "windows": 5346,
+                "confusion": [
+                    [
+                        1402,
+                        1271
+                    ],
+                    [
+                        907,
+                        1766
+                    ]
+                ],
+                "accuracy": 0.5925925925925926,
+                "loss": 1.0253386577773174,
+                "precision": 0.5943420778494426,
+                "AUROC": 0.6307778565749219,
+                "AUPRC": 0.5862114927006095,
+                "changed_decisions": 1822
+            }
+        },
+        "EEG-X(old)": {
+            "observed": {
+                "windows": 5346,
+                "confusion": [
+                    [
+                        1829,
+                        844
+                    ],
+                    [
+                        255,
+                        2418
+                    ]
+                ],
+                "accuracy": 0.7944257388701833,
+                "loss": 0.4745895294406376,
+                "precision": 0.8094510921434632,
+                "AUROC": 0.8725997837067381,
+                "AUPRC": 0.8419888572369445
+            },
+            "archive": {
+                "confusion": [
+                    [
+                        1829,
+                        844
+                    ],
+                    [
+                        255,
+                        2418
+                    ]
+                ],
+                "loss": 0.4745895850983979,
+                "accuracy": 0.7944257388701833,
+                "precision": 0.8094510921434632,
+                "AUROC": 0.8725997137270364,
+                "AUPRC": 0.8419887734073692
+            },
+            "same_counts": true,
+            "absolute_error": {
+                "loss": 5.565776028948477e-08,
+                "accuracy": 0.0,
+                "precision": 0.0,
+                "AUROC": 6.997970170008472e-08,
+                "AUPRC": 8.382957528141333e-08
+            }
+        },
+        "EEG2Rep": {
+            "observed": {
+                "windows": 5346,
+                "confusion": [
+                    [
+                        1898,
+                        775
+                    ],
+                    [
+                        470,
+                        2203
+                    ]
+                ],
+                "accuracy": 0.7671156004489338,
+                "loss": 0.5029810824467366,
+                "precision": 0.7706392486341278,
+                "AUROC": 0.8588769741448795,
+                "AUPRC": 0.8663683113376472
+            },
+            "archive": {
+                "confusion": [
+                    [
+                        1898,
+                        775
+                    ],
+                    [
+                        470,
+                        2203
+                    ]
+                ],
+                "loss": 0.5028067951651936,
+                "accuracy": 0.7671156004489338,
+                "precision": 0.7706392486341278,
+                "AUROC": 0.8589247702811322,
+                "AUPRC": 0.8664179035687782
+            },
+            "same_counts": true,
+            "absolute_error": {
+                "loss": 0.00017428728154300632,
+                "accuracy": 0.0,
+                "precision": 0.0,
+                "AUROC": 4.779613625272017e-05,
+                "AUPRC": 4.959223113099043e-05
+            }
+        },
+        "MAEEG": {
+            "observed": {
+                "windows": 5346,
+                "confusion": [
+                    [
+                        2450,
+                        223
+                    ],
+                    [
+                        1947,
+                        726
+                    ]
+                ],
+                "accuracy": 0.5940890385334829,
+                "loss": 0.6928838122617962,
+                "precision": 0.6611069478591232,
+                "AUROC": 0.5334603744837773,
+                "AUPRC": 0.6167244673677257
+            },
+            "archive": {
+                "confusion": [
+                    [
+                        2309,
+                        364
+                    ],
+                    [
+                        920,
+                        1753
+                    ]
+                ],
+                "loss": 0.5279105557870918,
+                "accuracy": 0.7598204264870931,
+                "precision": 0.7715703211024676,
+                "AUROC": 0.8173991651981426,
+                "AUPRC": 0.806217947173673
+            },
+            "same_counts": false,
+            "absolute_error": {
+                "loss": 0.1649732564747044,
+                "accuracy": 0.1657313879536102,
+                "precision": 0.11046337324334443,
+                "AUROC": 0.28393879071436534,
+                "AUPRC": 0.18949347980594733
+            }
+        },
+        "Biot": {
+            "observed": {
+                "windows": 5346,
+                "confusion": [
+                    [
+                        1657,
+                        1016
+                    ],
+                    [
+                        174,
+                        2499
+                    ]
+                ],
+                "accuracy": 0.7774036662925552,
+                "loss": 1.391387962287078,
+                "precision": 0.8079615100455021,
+                "AUROC": 0.8016786450922045,
+                "AUPRC": 0.6751686165619107
+            },
+            "archive": {
+                "confusion": [
+                    [
+                        1624,
+                        1049
+                    ],
+                    [
+                        245,
+                        2428
+                    ]
+                ],
+                "loss": 0.5586740798464974,
+                "accuracy": 0.7579498690609802,
+                "precision": 0.7836084962821495,
+                "AUROC": 0.8648841017174559,
+                "AUPRC": 0.8549746288314983
+            },
+            "same_counts": false,
+            "absolute_error": {
+                "loss": 0.8327138824405805,
+                "accuracy": 0.019453797231575032,
+                "precision": 0.024353013763352638,
+                "AUROC": 0.06320545662525134,
+                "AUPRC": 0.1798060122695876
+            }
+        }
+    },
+    "optimizer_checkpoints": {
+        "ICA_STEWmodel_last.pth": {
+            "epoch": 192,
+            "optimizer_steps": [
+                17472
+            ]
+        },
+        "ICA_STEW_model_last.pth": {
+            "epoch": 4,
+            "optimizer_steps": [
+                18200,
+                18528
+            ]
+        }
+    },
+    "archived_width64": {
+        "checkpoint": "Checkpoints/STEW_64/ICA_STEW_finetuned_model_last.pth",
+        "checkpoint_sha256": "292444ad5ba1c767c6037fb3c76bd90907c55481726658e617160aa13868b164",
+        "config": {
+            "emb_size": 64,
+            "layers": 4,
+            "patch_size": 128,
+            "patch_stride": 32
+        },
+        "observed": {
+            "windows": 5346,
+            "confusion": [
+                [
+                    1421,
+                    1252
+                ],
+                [
+                    116,
+                    2557
+                ]
+            ],
+            "accuracy": 0.7441077441077442,
+            "loss": 0.7664853376794566,
+            "precision": 0.7979165531486995,
+            "AUROC": 0.8506848703465073,
+            "AUPRC": 0.8132284988866394
+        },
+        "changed_decisions": 1024
+    }
+}

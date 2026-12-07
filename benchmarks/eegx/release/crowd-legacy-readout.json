@@ -1,0 +1,39 @@
+{
+    "sklearn": "1.5.2",
+    "scipy": "1.13.1",
+    "numpy": "2.0.2",
+    "results": {
+        "release_order": {
+            "accuracy": 0.8689910195456947,
+            "balanced_accuracy": 0.8690166565832684,
+            "auroc": 0.9492890646103975,
+            "confusion": [
+                [
+                    777,
+                    170
+                ],
+                [
+                    78,
+                    868
+                ]
+            ],
+            "predictions_sha256": "62ee641bd21324c678625a8eb20beef194a6da8197b52a656038408f809d7018"
+        },
+        "permuted_rows_seed_1234": {
+            "accuracy": 0.8689910195456947,
+            "balanced_accuracy": 0.8690166565832684,
+            "auroc": 0.9492890646103975,
+            "confusion": [
+                [
+                    777,
+                    170
+                ],
+                [
+                    78,
+                    868
+                ]
+            ],
+            "predictions_sha256": "62ee641bd21324c678625a8eb20beef194a6da8197b52a656038408f809d7018"
+        }
+    }
+}

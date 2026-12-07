@@ -1,0 +1,1668 @@
+{
+    "native_markers": {
+        "0": [
+            {
+                "device": "EPOCX",
+                "marker": 0,
+                "sampling_hz": 128,
+                "samples": 15368,
+                "interpolated": 0,
+                "matching_channels_median_r": 0.7543288295154003,
+                "runner_up_r": 0.2500284075285286,
+                "independent_channels_median_r": 0.6676470051645196,
+                "independent_runner_up_r": 0.03306997937425886
+            },
+            {
+                "device": "EPOCX",
+                "marker": 1,
+                "sampling_hz": 128,
+                "samples": 15368,
+                "interpolated": 0,
+                "matching_channels_median_r": 0.6952496858340254,
+                "runner_up_r": 0.22779024515461135,
+                "independent_channels_median_r": 0.6932541898511497,
+                "independent_runner_up_r": 0.043535460766245274
+            }
+        ],
+        "1": [
+            {
+                "device": "EPOCPLUS",
+                "marker": 0,
+                "sampling_hz": 128,
+                "samples": 15381,
+                "interpolated": 110,
+                "matching_channels_median_r": 0.6539522908322598,
+                "runner_up_r": 0.33273699994079486,
+                "independent_channels_median_r": 0.688047888283807,
+                "independent_runner_up_r": 0.08937067956995812
+            },
+            {
+                "device": "EPOCPLUS",
+                "marker": 1,
+                "sampling_hz": 128,
+                "samples": 15379,
+                "interpolated": 102,
+                "matching_channels_median_r": 0.6197600854018499,
+                "runner_up_r": 0.17998151803764217,
+                "independent_channels_median_r": 0.5893843801655706,
+                "independent_runner_up_r": 0.012267964016660703
+            }
+        ],
+        "2": [
+            {
+                "device": "EPOCPLUS",
+                "marker": 0,
+                "sampling_hz": 128,
+                "samples": 15394,
+                "interpolated": 36,
+                "matching_channels_median_r": 0.599312362661669,
+                "runner_up_r": 0.2604364830961676,
+                "independent_channels_median_r": 0.727648766602777,
+                "independent_runner_up_r": 0.037070703410502885
+            },
+            {
+                "device": "EPOCPLUS",
+                "marker": 1,
+                "sampling_hz": 128,
+                "samples": 15392,
+                "interpolated": 48,
+                "matching_channels_median_r": 0.8635651308842958,
+                "runner_up_r": 0.36254311333968536,
+                "independent_channels_median_r": 0.5609310716276104,
+                "independent_runner_up_r": 0.008143605290611646
+            }
+        ],
+        "3": [
+            {
+                "device": "EPOCPLUS",
+                "marker": 0,
+                "sampling_hz": 256,
+                "samples": 30802,
+                "interpolated": 0,
+                "matching_channels_median_r": 0.7558301274658564,
+                "runner_up_r": 0.4470756992038001,
+                "independent_channels_median_r": 0.7912895703506464,
+                "independent_runner_up_r": 0.12455244303512075
+            },
+            {
+                "device": "EPOCPLUS",
+                "marker": 1,
+                "sampling_hz": 256,
+                "samples": 30803,
+                "interpolated": 0,
+                "matching_channels_median_r": 0.7465226609168729,
+                "runner_up_r": 0.4234925390381554,
+                "independent_channels_median_r": 0.7133274357088525,
+                "independent_runner_up_r": 0.14018671204862068
+            }
+        ],
+        "4": [
+            {
+                "device": "EPOCX",
+                "marker": 0,
+                "sampling_hz": 128,
+                "samples": 15369,
+                "interpolated": 0,
+                "matching_channels_median_r": 0.6761304011227249,
+                "runner_up_r": 0.1841336381021792,
+                "independent_channels_median_r": 0.695076660208436,
+                "independent_runner_up_r": 0.02883894433984438
+            },
+            {
+                "device": "EPOCX",
+                "marker": 1,
+                "sampling_hz": 128,
+                "samples": 15369,
+                "interpolated": 0,
+                "matching_channels_median_r": 0.6681591412377734,
+                "runner_up_r": 0.14900557957364852,
+                "independent_channels_median_r": 0.6257925467525843,
+                "independent_runner_up_r": 0.035264385279509126
+            }
+        ],
+        "5": [
+            {
+                "device": "EPOC",
+                "marker": 0,
+                "sampling_hz": 128,
+                "samples": 15346,
+                "interpolated": 0,
+                "matching_channels_median_r": 0.6706380114546366,
+                "runner_up_r": 0.2283977017071837,
+                "independent_channels_median_r": 0.7727911773241884,
+                "independent_runner_up_r": 0.039886758738904196
+            },
+            {
+                "device": "EPOC",
+                "marker": 1,
+                "sampling_hz": 128,
+                "samples": 15347,
+                "interpolated": 0,
+                "matching_channels_median_r": 0.6697895077596699,
+                "runner_up_r": 0.21517183023084666,
+                "independent_channels_median_r": 0.6850793640874896,
+                "independent_runner_up_r": 0.06278057068619203
+            }
+        ],
+        "6": [
+            {
+                "device": "EPOCPLUS",
+                "marker": 0,
+                "sampling_hz": 128,
+                "samples": 15396,
+                "interpolated": 42,
+                "matching_channels_median_r": 0.6452086541355347,
+                "runner_up_r": 0.2551587912710088,
+                "independent_channels_median_r": 0.6784907569151379,
+                "independent_runner_up_r": 0.07652071811508657
+            },
+            {
+                "device": "EPOCPLUS",
+                "marker": 1,
+                "sampling_hz": 128,
+                "samples": 15394,
+                "interpolated": 41,
+                "matching_channels_median_r": 0.6259026898154538,
+                "runner_up_r": 0.22863858147595784,
+                "independent_channels_median_r": 0.6603636541568176,
+                "independent_runner_up_r": 0.046558093513360765
+            }
+        ],
+        "7": [
+            {
+                "device": "EPOCX",
+                "marker": 0,
+                "sampling_hz": 128,
+                "samples": 15382,
+                "interpolated": 0,
+                "matching_channels_median_r": 0.6928652734808137,
+                "runner_up_r": 0.28606181750520576,
+                "independent_channels_median_r": 0.6808733957503188,
+                "independent_runner_up_r": 0.09817558630237408
+            },
+            {
+                "device": "EPOCX",
+                "marker": 1,
+                "sampling_hz": 128,
+                "samples": 15380,
+                "interpolated": 0,
+                "matching_channels_median_r": 0.6925443226977728,
+                "runner_up_r": 0.21627801437221322,
+                "independent_channels_median_r": 0.5552564045300173,
+                "independent_runner_up_r": 0.05164351469583977
+            }
+        ],
+        "8": [
+            {
+                "device": "EPOCX",
+                "marker": 0,
+                "sampling_hz": 128,
+                "samples": 15374,
+                "interpolated": 0,
+                "matching_channels_median_r": 0.69700700686734,
+                "runner_up_r": 0.20963352644829236,
+                "independent_channels_median_r": 0.6138113659069964,
+                "independent_runner_up_r": 0.016521297113909133
+            },
+            {
+                "device": "EPOCX",
+                "marker": 1,
+                "sampling_hz": 128,
+                "samples": 15372,
+                "interpolated": 0,
+                "matching_channels_median_r": 0.6622506407826061,
+                "runner_up_r": 0.17005261216659198,
+                "independent_channels_median_r": 0.5810561163958612,
+                "independent_runner_up_r": 0.030595355987775477
+            }
+        ],
+        "9": [
+            {
+                "device": "EPOCPLUS",
+                "marker": 0,
+                "sampling_hz": 128,
+                "samples": 15394,
+                "interpolated": 128,
+                "matching_channels_median_r": 0.7077174707850846,
+                "runner_up_r": 0.31205018202326684,
+                "independent_channels_median_r": 0.4024417451752157,
+                "independent_runner_up_r": 0.060128424195127754
+            },
+            {
+                "device": "EPOCPLUS",
+                "marker": 1,
+                "sampling_hz": 128,
+                "samples": 15393,
+                "interpolated": 78,
+                "matching_channels_median_r": 0.5625399902204837,
+                "runner_up_r": 0.2152628376249543,
+                "independent_channels_median_r": 0.7406535869830326,
+                "independent_runner_up_r": 0.04732047223593993
+            }
+        ],
+        "10": [
+            {
+                "device": "EPOCX",
+                "marker": 0,
+                "sampling_hz": 128,
+                "samples": 15368,
+                "interpolated": 0,
+                "matching_channels_median_r": 0.6909418241591339,
+                "runner_up_r": 0.19183963927317568,
+                "independent_channels_median_r": 0.7799404583663028,
+                "independent_runner_up_r": 0.010395506967158505
+            },
+            {
+                "device": "EPOCX",
+                "marker": 1,
+                "sampling_hz": 128,
+                "samples": 15368,
+                "interpolated": 0,
+                "matching_channels_median_r": 0.6351552805537733,
+                "runner_up_r": 0.1991485286860334,
+                "independent_channels_median_r": 0.734208698027791,
+                "independent_runner_up_r": 0.010516349832135233
+            }
+        ],
+        "11": [
+            {
+                "device": "EPOCX",
+                "marker": 0,
+                "sampling_hz": 128,
+                "samples": 15369,
+                "interpolated": 0,
+                "matching_channels_median_r": 0.7540452029943159,
+                "runner_up_r": 0.2728545233879184,
+                "independent_channels_median_r": 0.5282643347355822,
+                "independent_runner_up_r": 0.03546253147535541
+            },
+            {
+                "device": "EPOCX",
+                "marker": 1,
+                "sampling_hz": 128,
+                "samples": 15371,
+                "interpolated": 0,
+                "matching_channels_median_r": 0.7205595606781934,
+                "runner_up_r": 0.2623665424293764,
+                "independent_channels_median_r": 0.48252215041261803,
+                "independent_runner_up_r": 0.02449193843731117
+            }
+        ],
+        "12": [
+            {
+                "device": "EPOCPLUS",
+                "marker": 0,
+                "sampling_hz": 128,
+                "samples": 15397,
+                "interpolated": 54,
+                "matching_channels_median_r": 0.6989202897621003,
+                "runner_up_r": 0.2138244360627954,
+                "independent_channels_median_r": 0.7612030184648487,
+                "independent_runner_up_r": 0.023102953340547454
+            },
+            {
+                "device": "EPOCPLUS",
+                "marker": 1,
+                "sampling_hz": 128,
+                "samples": 15391,
+                "interpolated": 54,
+                "matching_channels_median_r": 0.7278215600710289,
+                "runner_up_r": 0.19339287935789667,
+                "independent_channels_median_r": 0.7525793428755876,
+                "independent_runner_up_r": 0.04060125517350269
+            }
+        ]
+    },
+    "native_posterior": {
+        "0": {
+            "contact": {
+                "1": {
+                    "samples": 15368,
+                    "both_observed": 15368,
+                    "both_cq4": 15368,
+                    "interpolated": 0
+                },
+                "0": {
+                    "samples": 15368,
+                    "both_observed": 15368,
+                    "both_cq4": 15368,
+                    "interpolated": 0
+                }
+            },
+            "nonoverlapping_windows_closed_open": {
+                "first_30s": [
+                    15,
+                    15
+                ],
+                "after_32s": [
+                    44,
+                    44
+                ]
+            },
+            "canonical": {
+                "band_hz": [
+                    8.0,
+                    12.0
+                ],
+                "later_closed_minus_open_db": 1.1097220482997585,
+                "later_eyes_open_auroc": 0.5650826446280992
+            },
+            "individual": {
+                "band_hz": [
+                    9.5,
+                    11.5
+                ],
+                "later_closed_minus_open_db": 0.13264494720787567,
+                "later_eyes_open_auroc": 0.5542355371900827
+            }
+        },
+        "1": {
+            "contact": {
+                "1": {
+                    "samples": 15379,
+                    "both_observed": 15379,
+                    "both_cq4": 15379,
+                    "interpolated": 102
+                },
+                "0": {
+                    "samples": 15381,
+                    "both_observed": 15381,
+                    "both_cq4": 15381,
+                    "interpolated": 110
+                }
+            },
+            "nonoverlapping_windows_closed_open": {
+                "first_30s": [
+                    15,
+                    15
+                ],
+                "after_32s": [
+                    44,
+                    44
+                ]
+            },
+            "canonical": {
+                "band_hz": [
+                    8.0,
+                    12.0
+                ],
+                "later_closed_minus_open_db": 6.261075860809363,
+                "later_eyes_open_auroc": 0.8894628099173554
+            },
+            "individual": {
+                "band_hz": [
+                    8.5,
+                    10.5
+                ],
+                "later_closed_minus_open_db": 6.928151223111406,
+                "later_eyes_open_auroc": 0.90599173553719
+            }
+        },
+        "2": {
+            "contact": {
+                "1": {
+                    "samples": 15392,
+                    "both_observed": 15392,
+                    "both_cq4": 15392,
+                    "interpolated": 48
+                },
+                "0": {
+                    "samples": 15394,
+                    "both_observed": 15394,
+                    "both_cq4": 15394,
+                    "interpolated": 36
+                }
+            },
+            "nonoverlapping_windows_closed_open": {
+                "first_30s": [
+                    15,
+                    15
+                ],
+                "after_32s": [
+                    44,
+                    44
+                ]
+            },
+            "canonical": {
+                "band_hz": [
+                    8.0,
+                    12.0
+                ],
+                "later_closed_minus_open_db": 5.956501212014551,
+                "later_eyes_open_auroc": 0.9292355371900827
+            },
+            "individual": {
+                "band_hz": [
+                    10.0,
+                    12.0
+                ],
+                "later_closed_minus_open_db": 7.20349258515977,
+                "later_eyes_open_auroc": 0.9369834710743801
+            }
+        },
+        "3": {
+            "contact": {
+                "1": {
+                    "samples": 30803,
+                    "both_observed": 30803,
+                    "both_cq4": 30803,
+                    "interpolated": 0
+                },
+                "0": {
+                    "samples": 30802,
+                    "both_observed": 30802,
+                    "both_cq4": 30802,
+                    "interpolated": 0
+                }
+            },
+            "nonoverlapping_windows_closed_open": {
+                "first_30s": [
+                    15,
+                    15
+                ],
+                "after_32s": [
+                    44,
+                    44
+                ]
+            },
+            "canonical": {
+                "band_hz": [
+                    8.0,
+                    12.0
+                ],
+                "later_closed_minus_open_db": 0.16583123325779603,
+                "later_eyes_open_auroc": 0.5361570247933884
+            },
+            "individual": {
+                "band_hz": [
+                    7.5,
+                    9.5
+                ],
+                "later_closed_minus_open_db": 2.206964236933599,
+                "later_eyes_open_auroc": 0.6756198347107437
+            }
+        },
+        "4": {
+            "contact": {
+                "1": {
+                    "samples": 15369,
+                    "both_observed": 15369,
+                    "both_cq4": 15177,
+                    "interpolated": 0
+                },
+                "0": {
+                    "samples": 15369,
+                    "both_observed": 15369,
+                    "both_cq4": 15369,
+                    "interpolated": 0
+                }
+            },
+            "nonoverlapping_windows_closed_open": {
+                "first_30s": [
+                    15,
+                    15
+                ],
+                "after_32s": [
+                    44,
+                    44
+                ]
+            },
+            "canonical": {
+                "band_hz": [
+                    8.0,
+                    12.0
+                ],
+                "later_closed_minus_open_db": 2.715013509612744,
+                "later_eyes_open_auroc": 0.7913223140495869
+            },
+            "individual": {
+                "band_hz": [
+                    9.0,
+                    11.0
+                ],
+                "later_closed_minus_open_db": 3.6222997768094665,
+                "later_eyes_open_auroc": 0.7933884297520661
+            }
+        },
+        "5": {
+            "contact": {
+                "1": {
+                    "samples": 15347,
+                    "both_observed": 15347,
+                    "both_cq4": 15347,
+                    "interpolated": 0
+                },
+                "0": {
+                    "samples": 15346,
+                    "both_observed": 15346,
+                    "both_cq4": 15346,
+                    "interpolated": 0
+                }
+            },
+            "nonoverlapping_windows_closed_open": {
+                "first_30s": [
+                    14,
+                    14
+                ],
+                "after_32s": [
+                    43,
+                    43
+                ]
+            },
+            "canonical": {
+                "band_hz": [
+                    8.0,
+                    12.0
+                ],
+                "later_closed_minus_open_db": 2.034469856627277,
+                "later_eyes_open_auroc": 0.7149810708491077
+            },
+            "individual": {
+                "band_hz": [
+                    11.5,
+                    13.5
+                ],
+                "later_closed_minus_open_db": 3.5319271833765633,
+                "later_eyes_open_auroc": 0.7495943753380204
+            }
+        },
+        "6": {
+            "contact": {
+                "1": {
+                    "samples": 15394,
+                    "both_observed": 15394,
+                    "both_cq4": 15394,
+                    "interpolated": 41
+                },
+                "0": {
+                    "samples": 15396,
+                    "both_observed": 15396,
+                    "both_cq4": 15396,
+                    "interpolated": 42
+                }
+            },
+            "nonoverlapping_windows_closed_open": {
+                "first_30s": [
+                    15,
+                    15
+                ],
+                "after_32s": [
+                    44,
+                    44
+                ]
+            },
+            "canonical": {
+                "band_hz": [
+                    8.0,
+                    12.0
+                ],
+                "later_closed_minus_open_db": 8.463389735273445,
+                "later_eyes_open_auroc": 0.9886363636363636
+            },
+            "individual": {
+                "band_hz": [
+                    7.5,
+                    9.5
+                ],
+                "later_closed_minus_open_db": 10.09136318329326,
+                "later_eyes_open_auroc": 0.9891528925619835
+            }
+        },
+        "7": {
+            "contact": {
+                "1": {
+                    "samples": 15380,
+                    "both_observed": 15380,
+                    "both_cq4": 15380,
+                    "interpolated": 0
+                },
+                "0": {
+                    "samples": 15382,
+                    "both_observed": 15382,
+                    "both_cq4": 15382,
+                    "interpolated": 0
+                }
+            },
+            "nonoverlapping_windows_closed_open": {
+                "first_30s": [
+                    15,
+                    15
+                ],
+                "after_32s": [
+                    44,
+                    44
+                ]
+            },
+            "canonical": {
+                "band_hz": [
+                    8.0,
+                    12.0
+                ],
+                "later_closed_minus_open_db": 7.1294603911582595,
+                "later_eyes_open_auroc": 0.9705578512396694
+            },
+            "individual": {
+                "band_hz": [
+                    8.5,
+                    10.5
+                ],
+                "later_closed_minus_open_db": 7.4670530618341395,
+                "later_eyes_open_auroc": 0.956095041322314
+            }
+        },
+        "8": {
+            "contact": {
+                "1": {
+                    "samples": 15372,
+                    "both_observed": 15372,
+                    "both_cq4": 15372,
+                    "interpolated": 0
+                },
+                "0": {
+                    "samples": 15374,
+                    "both_observed": 15374,
+                    "both_cq4": 15374,
+                    "interpolated": 0
+                }
+            },
+            "nonoverlapping_windows_closed_open": {
+                "first_30s": [
+                    15,
+                    15
+                ],
+                "after_32s": [
+                    44,
+                    44
+                ]
+            },
+            "canonical": {
+                "band_hz": [
+                    8.0,
+                    12.0
+                ],
+                "later_closed_minus_open_db": 2.866889518002651,
+                "later_eyes_open_auroc": 0.753099173553719
+            },
+            "individual": {
+                "band_hz": [
+                    8.5,
+                    10.5
+                ],
+                "later_closed_minus_open_db": 2.0822439580118353,
+                "later_eyes_open_auroc": 0.7107438016528925
+            }
+        },
+        "9": {
+            "contact": {
+                "1": {
+                    "samples": 15393,
+                    "both_observed": 15393,
+                    "both_cq4": 15393,
+                    "interpolated": 78
+                },
+                "0": {
+                    "samples": 15394,
+                    "both_observed": 15394,
+                    "both_cq4": 15394,
+                    "interpolated": 128
+                }
+            },
+            "nonoverlapping_windows_closed_open": {
+                "first_30s": [
+                    15,
+                    15
+                ],
+                "after_32s": [
+                    44,
+                    44
+                ]
+            },
+            "canonical": {
+                "band_hz": [
+                    8.0,
+                    12.0
+                ],
+                "later_closed_minus_open_db": 8.266374211110715,
+                "later_eyes_open_auroc": 0.9648760330578512
+            },
+            "individual": {
+                "band_hz": [
+                    8.0,
+                    10.0
+                ],
+                "later_closed_minus_open_db": 10.163643229439938,
+                "later_eyes_open_auroc": 0.9752066115702479
+            }
+        },
+        "10": {
+            "contact": {
+                "1": {
+                    "samples": 15368,
+                    "both_observed": 15368,
+                    "both_cq4": 15368,
+                    "interpolated": 0
+                },
+                "0": {
+                    "samples": 15368,
+                    "both_observed": 15368,
+                    "both_cq4": 15368,
+                    "interpolated": 0
+                }
+            },
+            "nonoverlapping_windows_closed_open": {
+                "first_30s": [
+                    15,
+                    15
+                ],
+                "after_32s": [
+                    44,
+                    44
+                ]
+            },
+            "canonical": {
+                "band_hz": [
+                    8.0,
+                    12.0
+                ],
+                "later_closed_minus_open_db": 2.3826652078917228,
+                "later_eyes_open_auroc": 0.7608471074380165
+            },
+            "individual": {
+                "band_hz": [
+                    10.5,
+                    12.5
+                ],
+                "later_closed_minus_open_db": 2.0414717782239684,
+                "later_eyes_open_auroc": 0.7412190082644629
+            }
+        },
+        "11": {
+            "contact": {
+                "1": {
+                    "samples": 15371,
+                    "both_observed": 15371,
+                    "both_cq4": 15371,
+                    "interpolated": 0
+                },
+                "0": {
+                    "samples": 15369,
+                    "both_observed": 15369,
+                    "both_cq4": 15369,
+                    "interpolated": 0
+                }
+            },
+            "nonoverlapping_windows_closed_open": {
+                "first_30s": [
+                    15,
+                    15
+                ],
+                "after_32s": [
+                    44,
+                    44
+                ]
+            },
+            "canonical": {
+                "band_hz": [
+                    8.0,
+                    12.0
+                ],
+                "later_closed_minus_open_db": 0.9568698304630914,
+                "later_eyes_open_auroc": 0.5950413223140496
+            },
+            "individual": {
+                "band_hz": [
+                    8.5,
+                    10.5
+                ],
+                "later_closed_minus_open_db": 1.3462792723589363,
+                "later_eyes_open_auroc": 0.6575413223140496
+            }
+        },
+        "12": {
+            "contact": {
+                "1": {
+                    "samples": 15391,
+                    "both_observed": 15391,
+                    "both_cq4": 15391,
+                    "interpolated": 54
+                },
+                "0": {
+                    "samples": 15397,
+                    "both_observed": 15397,
+                    "both_cq4": 15397,
+                    "interpolated": 54
+                }
+            },
+            "nonoverlapping_windows_closed_open": {
+                "first_30s": [
+                    15,
+                    15
+                ],
+                "after_32s": [
+                    44,
+                    44
+                ]
+            },
+            "canonical": {
+                "band_hz": [
+                    8.0,
+                    12.0
+                ],
+                "later_closed_minus_open_db": 8.263890516565716,
+                "later_eyes_open_auroc": 0.9969008264462811
+            },
+            "individual": {
+                "band_hz": [
+                    9.0,
+                    11.0
+                ],
+                "later_closed_minus_open_db": 9.060644840451207,
+                "later_eyes_open_auroc": 0.9994834710743802
+            }
+        }
+    },
+    "results": {
+        "eeg2rep": {
+            "by_subject": {
+                "1": {
+                    "device": "EPOCPLUS",
+                    "calibration_threshold": 0.1027088191250734,
+                    "median_margin_closed_open": [
+                        -0.9318810557384659,
+                        1.1372986939886127
+                    ],
+                    "alpha_db_closed_minus_open": 8.441954612731934,
+                    "alpha_auroc": 0.9269786214572094,
+                    "relative_alpha_auroc": 0.9221737012188853,
+                    "default": {
+                        "windows": 690,
+                        "confusion": [
+                            [
+                                294,
+                                51
+                            ],
+                            [
+                                67,
+                                278
+                            ]
+                        ],
+                        "accuracy": 0.8289855072463768,
+                        "balanced_accuracy": 0.8289855072463768,
+                        "auroc": 0.9155891619407687,
+                        "predictions_sha256": "23be8551c0ecf7ac0e728572a7cd1ebde0b69b21ecd0c7ce72044c25d0173e07"
+                    },
+                    "calibrated": {
+                        "windows": 690,
+                        "confusion": [
+                            [
+                                304,
+                                41
+                            ],
+                            [
+                                80,
+                                265
+                            ]
+                        ],
+                        "accuracy": 0.8246376811594203,
+                        "balanced_accuracy": 0.8246376811594203,
+                        "auroc": 0.9155891619407687,
+                        "predictions_sha256": "6b378409cf95e978b92aa67a5de72f9a0b8f177c69120f4bba76fc7e039b8ba6"
+                    }
+                },
+                "9": {
+                    "device": "EPOCPLUS",
+                    "calibration_threshold": -2.3218136831041494,
+                    "median_margin_closed_open": [
+                        -4.42836321602113,
+                        -0.21526415018716918
+                    ],
+                    "alpha_db_closed_minus_open": 11.69355583190918,
+                    "alpha_auroc": 0.9954817530619708,
+                    "relative_alpha_auroc": 0.984607630618817,
+                    "default": {
+                        "windows": 691,
+                        "confusion": [
+                            [
+                                344,
+                                1
+                            ],
+                            [
+                                266,
+                                80
+                            ]
+                        ],
+                        "accuracy": 0.613603473227207,
+                        "balanced_accuracy": 0.6141576610538662,
+                        "auroc": 0.974373795761079,
+                        "predictions_sha256": "617dd9f3aa0d2438c483c18df1334e9ec1a6b2ebc599ebaeb364aea3d297afc8"
+                    },
+                    "calibrated": {
+                        "windows": 691,
+                        "confusion": [
+                            [
+                                295,
+                                50
+                            ],
+                            [
+                                5,
+                                341
+                            ]
+                        ],
+                        "accuracy": 0.9204052098408104,
+                        "balanced_accuracy": 0.9203107983580464,
+                        "auroc": 0.974373795761079,
+                        "predictions_sha256": "1287b1b8c24121d9560bbce8cb8e0d407c5bab2607b0484d0f94f0eb6d610b6c"
+                    }
+                },
+                "10": {
+                    "device": "EPOCX",
+                    "calibration_threshold": 0.6591376167808581,
+                    "median_margin_closed_open": [
+                        0.3597461895141262,
+                        0.9585290440475901
+                    ],
+                    "alpha_db_closed_minus_open": 2.9375429153442383,
+                    "alpha_auroc": 0.84627512810406,
+                    "relative_alpha_auroc": 0.8153554663704445,
+                    "default": {
+                        "windows": 689,
+                        "confusion": [
+                            [
+                                48,
+                                296
+                            ],
+                            [
+                                10,
+                                335
+                            ]
+                        ],
+                        "accuracy": 0.555878084179971,
+                        "balanced_accuracy": 0.5552746882372767,
+                        "auroc": 0.6341843613077183,
+                        "predictions_sha256": "802bb3a45168ea92f45d985003a9cc00f87ee8a1f1a2fc14cfdf374c86d318e1"
+                    },
+                    "calibrated": {
+                        "windows": 689,
+                        "confusion": [
+                            [
+                                166,
+                                178
+                            ],
+                            [
+                                94,
+                                251
+                            ]
+                        ],
+                        "accuracy": 0.6052249637155298,
+                        "balanced_accuracy": 0.6050471857094708,
+                        "auroc": 0.6341843613077183,
+                        "predictions_sha256": "dafb9e10e045e5cfd6e37a8c14f0f92cdbdf40fed50b365b4b3d26195a361331"
+                    }
+                },
+                "11": {
+                    "device": "EPOCX",
+                    "calibration_threshold": -0.7033097538938062,
+                    "median_margin_closed_open": [
+                        -0.913702607366396,
+                        -0.4929169004212165
+                    ],
+                    "alpha_db_closed_minus_open": 0.6309404373168945,
+                    "alpha_auroc": 0.6007632493639588,
+                    "relative_alpha_auroc": 0.6265363528863725,
+                    "default": {
+                        "windows": 689,
+                        "confusion": [
+                            [
+                                286,
+                                58
+                            ],
+                            [
+                                303,
+                                42
+                            ]
+                        ],
+                        "accuracy": 0.4760522496371553,
+                        "balanced_accuracy": 0.47656723963599595,
+                        "auroc": 0.5407819346140883,
+                        "predictions_sha256": "b58bffa87196f14d8a2bf823eb5ec7ca6afdca59d0724cb89a0b1547fd4adc4f"
+                    },
+                    "calibrated": {
+                        "windows": 689,
+                        "confusion": [
+                            [
+                                200,
+                                144
+                            ],
+                            [
+                                174,
+                                171
+                            ]
+                        ],
+                        "accuracy": 0.5384615384615384,
+                        "balanced_accuracy": 0.5385237613751264,
+                        "auroc": 0.5407819346140883,
+                        "predictions_sha256": "96a21f95739f2f47184f287454b4c53bf649f6d7f7493e58d134b2013d7f9460"
+                    }
+                },
+                "12": {
+                    "device": "EPOCPLUS",
+                    "calibration_threshold": 0.5353802846610334,
+                    "median_margin_closed_open": [
+                        -0.5439538357728083,
+                        1.6147144050948752
+                    ],
+                    "alpha_db_closed_minus_open": 7.994231224060059,
+                    "alpha_auroc": 0.9930509094477302,
+                    "relative_alpha_auroc": 0.983287392619156,
+                    "default": {
+                        "windows": 691,
+                        "confusion": [
+                            [
+                                290,
+                                56
+                            ],
+                            [
+                                17,
+                                328
+                            ]
+                        ],
+                        "accuracy": 0.894356005788712,
+                        "balanced_accuracy": 0.8944374633492502,
+                        "auroc": 0.9705118538996398,
+                        "predictions_sha256": "98054b55e790cf69ac5a642d1c9722b36bdaa823ec14808afe72b37aff9035b4"
+                    },
+                    "calibrated": {
+                        "windows": 691,
+                        "confusion": [
+                            [
+                                335,
+                                11
+                            ],
+                            [
+                                69,
+                                276
+                            ]
+                        ],
+                        "accuracy": 0.8842257597684515,
+                        "balanced_accuracy": 0.8841040462427746,
+                        "auroc": 0.9705118538996398,
+                        "predictions_sha256": "a7597d0fa9066665b50b639c3643af932cc95d7b64f152c3b656101ddc2b634c"
+                    }
+                }
+            },
+            "by_cohort": {
+                "eeg2rep": {
+                    "full": {
+                        "windows": 1893,
+                        "confusion": [
+                            [
+                                785,
+                                162
+                            ],
+                            [
+                                92,
+                                854
+                            ]
+                        ],
+                        "accuracy": 0.8658214474379292,
+                        "balanced_accuracy": 0.8658409442525746,
+                        "auroc": 0.9461278634432536,
+                        "predictions_sha256": "f6a19b0badec077fbf8beba8c6c6160302921ce5f5855a4c7a0258d8fa905449"
+                    },
+                    "nonoverlapping": {
+                        "windows": 240,
+                        "confusion": [
+                            [
+                                97,
+                                23
+                            ],
+                            [
+                                12,
+                                108
+                            ]
+                        ],
+                        "accuracy": 0.8541666666666666,
+                        "balanced_accuracy": 0.8541666666666667,
+                        "auroc": 0.9525000000000001,
+                        "predictions_sha256": "033d680b83066f0a904ee920b7487ea813c846a38df319ab131bbf06e07ef81d"
+                    },
+                    "evaluation_only": {
+                        "windows": 1381,
+                        "confusion": [
+                            [
+                                584,
+                                107
+                            ],
+                            [
+                                84,
+                                606
+                            ]
+                        ],
+                        "accuracy": 0.8616944243301955,
+                        "balanced_accuracy": 0.8617064116277606,
+                        "auroc": 0.9409593322007593,
+                        "predictions_sha256": "08b986def09406f140cd8f95398d0d40956d5a890e2fa428b35698fffc382286"
+                    },
+                    "calibrated": {
+                        "windows": 1381,
+                        "confusion": [
+                            [
+                                639,
+                                52
+                            ],
+                            [
+                                149,
+                                541
+                            ]
+                        ],
+                        "accuracy": 0.8544532947139754,
+                        "balanced_accuracy": 0.8544023574319931,
+                        "auroc": 0.9437886700643889,
+                        "predictions_sha256": "f45d54e0a8a174c3c728f380b35833b397711bc8bab2d05d6408015cacda13c8"
+                    },
+                    "alpha_auroc": 0.9592839075661207,
+                    "relative_alpha_auroc": 0.9466056155970451,
+                    "exhaustive_holdouts": {
+                        "count": 78,
+                        "observed": 0.869544639687809,
+                        "at_or_above_observed": 1,
+                        "at_or_below_observed": 78,
+                        "quantiles_05_50_95": [
+                            0.48381314873441317,
+                            0.6471588308614784,
+                            0.809559594425204
+                        ],
+                        "min": 0.45723280981992703,
+                        "max": 0.869544639687809
+                    }
+                },
+                "monster_bundled": {
+                    "full": {
+                        "windows": 2837,
+                        "confusion": [
+                            [
+                                946,
+                                471
+                            ],
+                            [
+                                778,
+                                642
+                            ]
+                        ],
+                        "accuracy": 0.5597462107860416,
+                        "balanced_accuracy": 0.5598601488962001,
+                        "auroc": 0.6651311538958521,
+                        "predictions_sha256": "48f2e5410c0d29c85444f2a7223e18ff69cd0398391e7a4ce81be5c9ac7585a5"
+                    },
+                    "nonoverlapping": {
+                        "windows": 358,
+                        "confusion": [
+                            [
+                                113,
+                                65
+                            ],
+                            [
+                                98,
+                                82
+                            ]
+                        ],
+                        "accuracy": 0.5446927374301676,
+                        "balanced_accuracy": 0.5451935081148565,
+                        "auroc": 0.6621098626716604,
+                        "predictions_sha256": "27ec1c5b5bc271e1eff240e367c1925fc8bbeb2bcc216ac9ee199fabe01498c4"
+                    },
+                    "evaluation_only": {
+                        "windows": 2069,
+                        "confusion": [
+                            [
+                                678,
+                                355
+                            ],
+                            [
+                                579,
+                                457
+                            ]
+                        ],
+                        "accuracy": 0.5485741904301595,
+                        "balanced_accuracy": 0.5487302231009878,
+                        "auroc": 0.658211454436043,
+                        "predictions_sha256": "297f9ccdfd1df9ea48699aaf513a673032a3b7f4f77c62747bd92093a2149c69"
+                    },
+                    "calibrated": {
+                        "windows": 2069,
+                        "confusion": [
+                            [
+                                661,
+                                372
+                            ],
+                            [
+                                273,
+                                763
+                            ]
+                        ],
+                        "accuracy": 0.6882551957467375,
+                        "balanced_accuracy": 0.688185159990581,
+                        "auroc": 0.7724483922451009,
+                        "predictions_sha256": "b1f6213e2cb2b35009e2d122f85829e76c5c094109706ce83e26504d1cbab25f"
+                    },
+                    "alpha_auroc": 0.6666708081942608,
+                    "relative_alpha_auroc": 0.710430685737573,
+                    "exhaustive_holdouts": {
+                        "count": 286,
+                        "observed": 0.5669068752671286,
+                        "at_or_above_observed": 232,
+                        "at_or_below_observed": 55,
+                        "quantiles_05_50_95": [
+                            0.5146365794520419,
+                            0.6369017275346722,
+                            0.7698818262182403
+                        ],
+                        "min": 0.4610971403580268,
+                        "max": 0.8583099502917786
+                    }
+                }
+            }
+        },
+        "monster": {
+            "by_subject": {
+                "1": {
+                    "device": "EPOCPLUS",
+                    "calibration_threshold": -0.4295823369109313,
+                    "median_margin_closed_open": [
+                        -1.9501629815234376,
+                        1.090998307701575
+                    ],
+                    "alpha_db_closed_minus_open": 9.347427368164062,
+                    "alpha_auroc": 0.9434371304690579,
+                    "relative_alpha_auroc": 0.9402031748306876,
+                    "default": {
+                        "windows": 689,
+                        "confusion": [
+                            [
+                                310,
+                                35
+                            ],
+                            [
+                                72,
+                                272
+                            ]
+                        ],
+                        "accuracy": 0.8447024673439768,
+                        "balanced_accuracy": 0.8446241995281429,
+                        "auroc": 0.9254044489383215,
+                        "predictions_sha256": "1458de08cd7e107012673ad5e8b072d78e9bf51dc6d8c520d886e07dca46c408"
+                    },
+                    "calibrated": {
+                        "windows": 689,
+                        "confusion": [
+                            [
+                                282,
+                                63
+                            ],
+                            [
+                                30,
+                                314
+                            ]
+                        ],
+                        "accuracy": 0.865021770682148,
+                        "balanced_accuracy": 0.8650910010111224,
+                        "auroc": 0.9254044489383215,
+                        "predictions_sha256": "d9a3c7cc239c1e896256890d8ce1b984a14adac97a659dac0f61b6b1615bbef0"
+                    }
+                },
+                "9": {
+                    "device": "EPOCPLUS",
+                    "calibration_threshold": -4.072722397131731,
+                    "median_margin_closed_open": [
+                        -7.553069779634253,
+                        -0.5923750146292087
+                    ],
+                    "alpha_db_closed_minus_open": 11.631149291992188,
+                    "alpha_auroc": 0.9954945492090878,
+                    "relative_alpha_auroc": 0.9812094095982193,
+                    "default": {
+                        "windows": 690,
+                        "confusion": [
+                            [
+                                344,
+                                1
+                            ],
+                            [
+                                281,
+                                64
+                            ]
+                        ],
+                        "accuracy": 0.591304347826087,
+                        "balanced_accuracy": 0.591304347826087,
+                        "auroc": 0.9665028355387524,
+                        "predictions_sha256": "4906a0620c8a633afb884b0b11ce962f81caa0fcc9c6f53cf8183405969341db"
+                    },
+                    "calibrated": {
+                        "windows": 690,
+                        "confusion": [
+                            [
+                                267,
+                                78
+                            ],
+                            [
+                                1,
+                                344
+                            ]
+                        ],
+                        "accuracy": 0.8855072463768116,
+                        "balanced_accuracy": 0.8855072463768117,
+                        "auroc": 0.9665028355387524,
+                        "predictions_sha256": "94616c96114e0e87b4a199462f07e8d02ab94c33856bb0487f89e44147ba867e"
+                    }
+                },
+                "10": {
+                    "device": "EPOCX",
+                    "calibration_threshold": 0.33158152513382533,
+                    "median_margin_closed_open": [
+                        0.04659593615673992,
+                        0.6165671141109107
+                    ],
+                    "alpha_db_closed_minus_open": 3.037716865539551,
+                    "alpha_auroc": 0.8499802499281814,
+                    "relative_alpha_auroc": 0.820705257110026,
+                    "default": {
+                        "windows": 688,
+                        "confusion": [
+                            [
+                                122,
+                                222
+                            ],
+                            [
+                                42,
+                                302
+                            ]
+                        ],
+                        "accuracy": 0.6162790697674418,
+                        "balanced_accuracy": 0.6162790697674418,
+                        "auroc": 0.6394672796106002,
+                        "predictions_sha256": "804c979fede406d18dece8185a34f42081ed4a3c2d8521122571022013522ee5"
+                    },
+                    "calibrated": {
+                        "windows": 688,
+                        "confusion": [
+                            [
+                                200,
+                                144
+                            ],
+                            [
+                                113,
+                                231
+                            ]
+                        ],
+                        "accuracy": 0.626453488372093,
+                        "balanced_accuracy": 0.626453488372093,
+                        "auroc": 0.6394672796106002,
+                        "predictions_sha256": "79a539e54599d54f677df6babea7d87a2eeb4bcd0f800087ebb2baf50af44db9"
+                    }
+                },
+                "11": {
+                    "device": "EPOCX",
+                    "calibration_threshold": -0.9376638963578794,
+                    "median_margin_closed_open": [
+                        -1.1286043313204124,
+                        -0.7467234613953463
+                    ],
+                    "alpha_db_closed_minus_open": 0.9969549179077148,
+                    "alpha_auroc": 0.6058199870726803,
+                    "relative_alpha_auroc": 0.6413117638609596,
+                    "default": {
+                        "windows": 688,
+                        "confusion": [
+                            [
+                                297,
+                                47
+                            ],
+                            [
+                                317,
+                                27
+                            ]
+                        ],
+                        "accuracy": 0.47093023255813954,
+                        "balanced_accuracy": 0.47093023255813954,
+                        "auroc": 0.5146278393726339,
+                        "predictions_sha256": "a23229be3f1b60ff00c63e47a4f2595a4bf7514f0d1dd944071fdc5416b2af27"
+                    },
+                    "calibrated": {
+                        "windows": 688,
+                        "confusion": [
+                            [
+                                175,
+                                169
+                            ],
+                            [
+                                159,
+                                185
+                            ]
+                        ],
+                        "accuracy": 0.5232558139534884,
+                        "balanced_accuracy": 0.5232558139534884,
+                        "auroc": 0.5146278393726339,
+                        "predictions_sha256": "9fe79921f39bddad8fe308b75d9e48d9c53adbbf6d3ff904012abe580afcc5f2"
+                    }
+                },
+                "12": {
+                    "device": "EPOCPLUS",
+                    "calibration_threshold": 0.227532558688037,
+                    "median_margin_closed_open": [
+                        -1.1093394128331424,
+                        1.5644045302092164
+                    ],
+                    "alpha_db_closed_minus_open": 8.351293563842773,
+                    "alpha_auroc": 0.9926965212377474,
+                    "relative_alpha_auroc": 0.9804808495992919,
+                    "default": {
+                        "windows": 690,
+                        "confusion": [
+                            [
+                                315,
+                                30
+                            ],
+                            [
+                                28,
+                                317
+                            ]
+                        ],
+                        "accuracy": 0.9159420289855073,
+                        "balanced_accuracy": 0.9159420289855071,
+                        "auroc": 0.9730140726738081,
+                        "predictions_sha256": "7927a852ffd130c545bfa9e3f5825792ef7aad90b0d41673a5270f7873b5b7d7"
+                    },
+                    "calibrated": {
+                        "windows": 690,
+                        "confusion": [
+                            [
+                                331,
+                                14
+                            ],
+                            [
+                                39,
+                                306
+                            ]
+                        ],
+                        "accuracy": 0.9231884057971015,
+                        "balanced_accuracy": 0.9231884057971014,
+                        "auroc": 0.9730140726738081,
+                        "predictions_sha256": "6cfc73aca49bf572667a4952a2b56af6e1c0aa7eb5baa9ffb3f590a1f38f6aeb"
+                    }
+                }
+            },
+            "by_cohort": {
+                "eeg2rep": {
+                    "full": {
+                        "windows": 1891,
+                        "confusion": [
+                            [
+                                844,
+                                102
+                            ],
+                            [
+                                112,
+                                833
+                            ]
+                        ],
+                        "accuracy": 0.886832363828662,
+                        "balanced_accuracy": 0.886829535666745,
+                        "auroc": 0.9537176862758258,
+                        "predictions_sha256": "7f79577e68e68afcc483accd0999707579f3c9777f7d7f59a0d9f4517173d8f5"
+                    },
+                    "nonoverlapping": {
+                        "windows": 239,
+                        "confusion": [
+                            [
+                                108,
+                                12
+                            ],
+                            [
+                                11,
+                                108
+                            ]
+                        ],
+                        "accuracy": 0.9037656903765691,
+                        "balanced_accuracy": 0.903781512605042,
+                        "auroc": 0.9684873949579832,
+                        "predictions_sha256": "2f7fca8932c51046b8f2f47ef05e8197570faa76698a9313816db7198f7286ac"
+                    },
+                    "evaluation_only": {
+                        "windows": 1379,
+                        "confusion": [
+                            [
+                                625,
+                                65
+                            ],
+                            [
+                                100,
+                                589
+                            ]
+                        ],
+                        "accuracy": 0.8803480783176215,
+                        "balanced_accuracy": 0.8803296102311688,
+                        "auroc": 0.9482930523127405,
+                        "predictions_sha256": "e02952b2fe62b4ad24ff5e446269e433ea1d1a2983e208f88399130ecc552db1"
+                    },
+                    "calibrated": {
+                        "windows": 1379,
+                        "confusion": [
+                            [
+                                613,
+                                77
+                            ],
+                            [
+                                69,
+                                620
+                            ]
+                        ],
+                        "accuracy": 0.8941261783901377,
+                        "balanced_accuracy": 0.8941303296102312,
+                        "auroc": 0.9460087082728592,
+                        "predictions_sha256": "962ca7d9feb3b00024f92e9c0f06edb909290a834a22977c2cfe8bdfc433f95f"
+                    },
+                    "alpha_auroc": 0.9671924113784579,
+                    "relative_alpha_auroc": 0.9544570846896427,
+                    "exhaustive_holdouts": {
+                        "count": 78,
+                        "observed": 0.8884207523742408,
+                        "at_or_above_observed": 2,
+                        "at_or_below_observed": 77,
+                        "quantiles_05_50_95": [
+                            0.48338052522522373,
+                            0.6512682192914752,
+                            0.8151130910433235
+                        ],
+                        "min": 0.45851426781659343,
+                        "max": 0.8952380952380952
+                    }
+                },
+                "monster_bundled": {
+                    "full": {
+                        "windows": 2834,
+                        "confusion": [
+                            [
+                                1056,
+                                361
+                            ],
+                            [
+                                865,
+                                552
+                            ]
+                        ],
+                        "accuracy": 0.5673959068454482,
+                        "balanced_accuracy": 0.5673959068454482,
+                        "auroc": 0.6656533304380869,
+                        "predictions_sha256": "51e7f028dad1e3e9ab0b003024ef281f15190cc852cf9788a420c4d201ee39e2"
+                    },
+                    "nonoverlapping": {
+                        "windows": 356,
+                        "confusion": [
+                            [
+                                136,
+                                42
+                            ],
+                            [
+                                107,
+                                71
+                            ]
+                        ],
+                        "accuracy": 0.5814606741573034,
+                        "balanced_accuracy": 0.5814606741573034,
+                        "auroc": 0.6731473298825906,
+                        "predictions_sha256": "390645910d30c61b81600a59d4ec9922daf9aa52fac5f92cc090f3f0b975cfd4"
+                    },
+                    "evaluation_only": {
+                        "windows": 2066,
+                        "confusion": [
+                            [
+                                763,
+                                270
+                            ],
+                            [
+                                640,
+                                393
+                            ]
+                        ],
+                        "accuracy": 0.5595353339787028,
+                        "balanced_accuracy": 0.5595353339787028,
+                        "auroc": 0.6572938152300324,
+                        "predictions_sha256": "de20951ecd101edcbb2f56f11e50be207f1252a155dc1733eee9f786f85ff564"
+                    },
+                    "calibrated": {
+                        "windows": 2066,
+                        "confusion": [
+                            [
+                                642,
+                                391
+                            ],
+                            [
+                                273,
+                                760
+                            ]
+                        ],
+                        "accuracy": 0.6786060019361084,
+                        "balanced_accuracy": 0.6786060019361084,
+                        "auroc": 0.7593996377059459,
+                        "predictions_sha256": "b01c8fab82b2e76cd1994503de4ae4c25cc4f3b1d081011920d0f4f0327ad630"
+                    },
+                    "alpha_auroc": 0.669177429628829,
+                    "relative_alpha_auroc": 0.7149633271560331,
+                    "exhaustive_holdouts": {
+                        "count": 286,
+                        "observed": 0.5673959068454482,
+                        "at_or_above_observed": 238,
+                        "at_or_below_observed": 49,
+                        "quantiles_05_50_95": [
+                            0.5177823847529621,
+                            0.6480139630700044,
+                            0.7884225782704394
+                        ],
+                        "min": 0.46156558533145275,
+                        "max": 0.8867743390006301
+                    }
+                }
+            }
+        }
+    }
+}

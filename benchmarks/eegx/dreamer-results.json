@@ -1,0 +1,194 @@
+{
+    "arousal": {
+        "windows": 29608,
+        "confusion": [
+            [
+                7295,
+                4354
+            ],
+            [
+                10769,
+                7190
+            ]
+        ],
+        "sklearn": {
+            "acc": 0.4892258848959741,
+            "bal_acc": 0.5132951893920812,
+            "auroc": 0.5215131717765904
+        },
+        "neuralbench": {
+            "47": {
+                "acc": 0.4892258942127228,
+                "bal_acc": 0.5132951736450195,
+                "auroc": 0.5215131640434265
+            },
+            "256": {
+                "acc": 0.4892258942127228,
+                "bal_acc": 0.5132951736450195,
+                "auroc": 0.5215131640434265
+            }
+        },
+        "checkpoint": "15a7e740a0ffb292824d1db58254ef23a80129b77f31b765d24bf8d2e0233de0",
+        "predictions_sha256": "6ebabece4268ba94db595ea76fdca08c9dbea65c3b119f0dbe207deeed869e6d"
+    },
+    "valence": {
+        "windows": 29608,
+        "confusion": [
+            [
+                11928,
+                5278
+            ],
+            [
+                6136,
+                6266
+            ]
+        ],
+        "sklearn": {
+            "acc": 0.6144960821399622,
+            "bal_acc": 0.5992438160253688,
+            "auroc": 0.6267020550262026
+        },
+        "neuralbench": {
+            "47": {
+                "acc": 0.614496111869812,
+                "bal_acc": 0.5992438197135925,
+                "auroc": 0.626702070236206
+            },
+            "256": {
+                "acc": 0.614496111869812,
+                "bal_acc": 0.5992438197135925,
+                "auroc": 0.626702070236206
+            }
+        }
+    },
+    "different_labels": 15089,
+    "test_subjects": [
+        3,
+        5,
+        9,
+        21
+    ],
+    "count_matched_splits": {
+        "arousal": [],
+        "arousal_reversed": [
+            {
+                "subjects": [
+                    2,
+                    11,
+                    15,
+                    16
+                ],
+                "confusion": [
+                    [
+                        12117,
+                        3388
+                    ],
+                    [
+                        11561,
+                        2542
+                    ]
+                ],
+                "matches_archive": false
+            },
+            {
+                "subjects": [
+                    15,
+                    18,
+                    21,
+                    23
+                ],
+                "confusion": [
+                    [
+                        11049,
+                        4456
+                    ],
+                    [
+                        10463,
+                        3640
+                    ]
+                ],
+                "matches_archive": false
+            }
+        ],
+        "valence": [
+            {
+                "subjects": [
+                    1,
+                    9,
+                    10,
+                    16
+                ],
+                "confusion": [
+                    [
+                        12407,
+                        3098
+                    ],
+                    [
+                        10581,
+                        3522
+                    ]
+                ],
+                "matches_archive": false
+            },
+            {
+                "subjects": [
+                    1,
+                    9,
+                    10,
+                    18
+                ],
+                "confusion": [
+                    [
+                        10539,
+                        4966
+                    ],
+                    [
+                        8498,
+                        5605
+                    ]
+                ],
+                "matches_archive": false
+            },
+            {
+                "subjects": [
+                    5,
+                    12,
+                    13,
+                    23
+                ],
+                "confusion": [
+                    [
+                        14193,
+                        1312
+                    ],
+                    [
+                        12489,
+                        1614
+                    ]
+                ],
+                "matches_archive": false
+            }
+        ],
+        "valence_reversed": [
+            {
+                "subjects": [
+                    3,
+                    10,
+                    19,
+                    23
+                ],
+                "confusion": [
+                    [
+                        10931,
+                        4574
+                    ],
+                    [
+                        10463,
+                        3640
+                    ]
+                ],
+                "matches_archive": false
+            }
+        ]
+    }
+}

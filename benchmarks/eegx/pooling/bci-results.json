@@ -1,0 +1,130 @@
+{
+    "observed": {
+        "test_subjects": [
+            "Tangermann2012Review/2",
+            "Tangermann2012Review/8"
+        ],
+        "windows": 1152,
+        "confusion": [
+            [
+                58,
+                116,
+                22,
+                92
+            ],
+            [
+                33,
+                179,
+                19,
+                57
+            ],
+            [
+                52,
+                99,
+                48,
+                89
+            ],
+            [
+                52,
+                108,
+                11,
+                117
+            ]
+        ],
+        "acc": 0.3489583432674408,
+        "neuralbench_bal_acc": 0.3489583432674408,
+        "sklearn_bal_acc": 0.34895833333333337,
+        "weighted_f1": 0.32616799948170044,
+        "targets_sha256": "63b75bbca68749a466c47a394facda18d4389eb3a7f8de6d78da3783b9ad17d6",
+        "predictions_sha256": "046ed55725dc534702f5427c497f809aca1e0e8e3024553693da6871d1572e8e"
+    },
+    "permuted": {
+        "test_subjects": [
+            "Tangermann2012Review/2",
+            "Tangermann2012Review/8"
+        ],
+        "windows": 1152,
+        "confusion": [
+            [
+                114,
+                108,
+                35,
+                31
+            ],
+            [
+                114,
+                100,
+                30,
+                44
+            ],
+            [
+                92,
+                129,
+                39,
+                28
+            ],
+            [
+                93,
+                123,
+                37,
+                35
+            ]
+        ],
+        "acc": 0.25,
+        "neuralbench_bal_acc": 0.25,
+        "sklearn_bal_acc": 0.25,
+        "weighted_f1": 0.23469168828886927,
+        "targets_sha256": "63b75bbca68749a466c47a394facda18d4389eb3a7f8de6d78da3783b9ad17d6",
+        "predictions_sha256": "8419ebc26acbbf0ca93d7f1714d40e10c380a0ae01c8698182f0ba754fdcde1d"
+    },
+    "cov_ts_lr": {
+        "test_subjects": [
+            "Tangermann2012Review/2",
+            "Tangermann2012Review/8"
+        ],
+        "windows": 1152,
+        "confusion": [
+            [
+                50,
+                121,
+                30,
+                87
+            ],
+            [
+                35,
+                190,
+                24,
+                39
+            ],
+            [
+                53,
+                109,
+                39,
+                87
+            ],
+            [
+                47,
+                94,
+                15,
+                132
+            ]
+        ],
+        "acc": 0.3567708432674408,
+        "neuralbench_bal_acc": 0.3567708432674408,
+        "sklearn_bal_acc": 0.3567708333333333,
+        "weighted_f1": 0.32481581504424895,
+        "targets_sha256": "63b75bbca68749a466c47a394facda18d4389eb3a7f8de6d78da3783b9ad17d6",
+        "predictions_sha256": "ab7e4e7dd39b4c3678cf30f76676d7e3d268eaacecc7f6d67b6dac402926a203"
+    },
+    "protocol": {
+        "seconds": 4.0,
+        "windows_per_split": {
+            "train": 3456,
+            "test": 1152,
+            "val": 576
+        },
+        "validation_subjects": [
+            "Tangermann2012Review/4"
+        ]
+    }
+}

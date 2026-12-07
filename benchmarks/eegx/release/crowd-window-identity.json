@@ -1,0 +1,19 @@
+{
+    "candidate_windows": 12296,
+    "public_windows": 12296,
+    "identical_float32": 0,
+    "different_recording_counts": [
+        {
+            "subject": 2,
+            "label": 0,
+            "public": 473,
+            "native": 474
+        },
+        {
+            "subject": 2,
+            "label": 1,
+            "public": 474,
+            "native": 473
+        }
+    ]
+}

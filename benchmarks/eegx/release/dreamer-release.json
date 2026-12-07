@@ -1,0 +1,29 @@
+{
+    "bundle_sha256": "522df7559540bf323858dc9bde1613fcf14d315eee11834f3c10269b416e14eb",
+    "checkpoint_sha256": "15a7e740a0ffb292824d1db58254ef23a80129b77f31b765d24bf8d2e0233de0",
+    "target": "DREAMER",
+    "system": "Linux",
+    "machine": "x86_64",
+    "torch": "2.10.0+cpu",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.5",
+    "python": "3.12.3",
+    "eeg2rep_train_windows": 66780,
+    "eeg2rep_test": {
+        "windows": 18550,
+        "confusion": [
+            [
+                7483,
+                0
+            ],
+            [
+                11067,
+                0
+            ]
+        ],
+        "accuracy": 0.4033962264150943,
+        "balanced_accuracy": 0.5,
+        "auroc": 0.4416848848232977,
+        "predictions_sha256": "89202110d7c47334eacf18ea1a5762b4b42bd840705db33e5f762738efb24b30"
+    }
+}

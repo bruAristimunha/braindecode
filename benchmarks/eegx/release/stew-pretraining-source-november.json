@@ -1,0 +1,54 @@
+{
+    "pretraining_epoch": 192,
+    "strict_state_entries": 194,
+    "windows": 8,
+    "target_sha256": "b7dc35a518d0a7be66b2ab5db17cdb32f7505ba86373a538949088f08a65277d",
+    "one_batch_losses": {
+        "loss": 3.8018805980682373,
+        "align": 1.1062475442886353,
+        "std": 0.5778518915176392,
+        "cov": 0.12763318419456482,
+        "rec": 1.9901479482650757
+    },
+    "emitted_probe_log_columns": 6,
+    "carried_grad_norms": {
+        "mask_token": 0.3156864047050476,
+        "Layer_Norm.weight": 1.2809154987335205,
+        "Layer_Norm.bias": 0.0,
+        "Norm.weight": 0.8671115040779114,
+        "Norm.bias": 0.9721279144287109,
+        "Norm2.weight": 0.592164933681488,
+        "Norm2.bias": 1.1214741468429565
+    },
+    "october_position_sha256": "56eb97b86d9bee4600915a9f7bf5c31f436d4d5834ddce45bf094537a821e4c9",
+    "finetuned_november_positions": {
+        "confusion": [
+            [
+                1147,
+                1526
+            ],
+            [
+                368,
+                2305
+            ]
+        ],
+        "accuracy": 0.6457164234942012,
+        "changed_decisions": 1832,
+        "max_abs_logit": 4.391112327575684
+    },
+    "finetuned_october_positions": {
+        "confusion": [
+            [
+                1901,
+                772
+            ],
+            [
+                280,
+                2393
+            ]
+        ],
+        "accuracy": 0.8032173587729143,
+        "changed_decisions": 0,
+        "max_abs_logit": 2.086162567138672e-06
+    }
+}

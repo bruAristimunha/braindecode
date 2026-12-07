@@ -1,0 +1,131 @@
+{
+    "observed": {
+        "test_subjects": [
+            "Kalunga2016Online/2",
+            "Kalunga2016Online/8"
+        ],
+        "windows": 128,
+        "confusion": [
+            [
+                22,
+                3,
+                5,
+                2
+            ],
+            [
+                8,
+                1,
+                19,
+                4
+            ],
+            [
+                5,
+                3,
+                19,
+                5
+            ],
+            [
+                17,
+                4,
+                11,
+                0
+            ]
+        ],
+        "acc": 0.328125,
+        "neuralbench_bal_acc": 0.328125,
+        "sklearn_bal_acc": 0.328125,
+        "weighted_f1": 0.2530454042081949,
+        "targets_sha256": "67d713a6c561ad37c911d1d0f0dd699fd11cd66101739d138f20f7e0e5ad153e",
+        "predictions_sha256": "c73ad83da29bdb96c0e77e2cb7a91334ee0892e0208f53cfb2b469cc8dd8a8f4"
+    },
+    "permuted": {
+        "test_subjects": [
+            "Kalunga2016Online/2",
+            "Kalunga2016Online/8"
+        ],
+        "windows": 128,
+        "confusion": [
+            [
+                7,
+                2,
+                18,
+                5
+            ],
+            [
+                14,
+                2,
+                8,
+                8
+            ],
+            [
+                16,
+                1,
+                12,
+                3
+            ],
+            [
+                13,
+                1,
+                14,
+                4
+            ]
+        ],
+        "acc": 0.1953125,
+        "neuralbench_bal_acc": 0.1953125,
+        "sklearn_bal_acc": 0.1953125,
+        "weighted_f1": 0.1788888261930624,
+        "targets_sha256": "67d713a6c561ad37c911d1d0f0dd699fd11cd66101739d138f20f7e0e5ad153e",
+        "predictions_sha256": "b2e3502319dce28ecbf456ebba1f58e1307cf7f819cd11207741841da8896f9b"
+    },
+    "cospectra_log_lr": {
+        "test_subjects": [
+            "Kalunga2016Online/2",
+            "Kalunga2016Online/8"
+        ],
+        "windows": 128,
+        "confusion": [
+            [
+                13,
+                10,
+                4,
+                5
+            ],
+            [
+                3,
+                25,
+                3,
+                1
+            ],
+            [
+                7,
+                10,
+                15,
+                0
+            ],
+            [
+                12,
+                7,
+                1,
+                12
+            ]
+        ],
+        "acc": 0.5078125,
+        "neuralbench_bal_acc": 0.5078125,
+        "sklearn_bal_acc": 0.5078125,
+        "weighted_f1": 0.5021880855462945,
+        "targets_sha256": "67d713a6c561ad37c911d1d0f0dd699fd11cd66101739d138f20f7e0e5ad153e",
+        "predictions_sha256": "796793937e8431177c3a486afaa180f41016b1de192aab899dbcae3513c1ede9"
+    },
+    "protocol": {
+        "seconds": 2.0,
+        "input_amplitude": "filtered microvolts",
+        "windows_per_split": {
+            "train": 704,
+            "test": 128,
+            "val": 128
+        },
+        "validation_subjects": [
+            "Kalunga2016Online/10"
+        ]
+    }
+}

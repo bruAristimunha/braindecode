@@ -1,0 +1,738 @@
+{
+    "test_subjects": {
+        "monster_fold_0": [
+            8,
+            11,
+            14,
+            17,
+            20,
+            27,
+            28,
+            30,
+            35,
+            39,
+            41,
+            43
+        ],
+        "december": [
+            2,
+            8,
+            18,
+            21,
+            22,
+            25,
+            36,
+            37,
+            38,
+            42
+        ]
+    },
+    "stride_in_samples": {
+        "monster_fold_0": {
+            "32": {
+                "supplied": {
+                    "condition": {
+                        "windows": 14232,
+                        "confusion": [
+                            [
+                                2935,
+                                4181
+                            ],
+                            [
+                                209,
+                                6907
+                            ]
+                        ],
+                        "accuracy": 0.691540191118606,
+                        "balanced_accuracy": 0.691540191118606,
+                        "auroc": 0.8452845952608677,
+                        "predictions_sha256": "5f0ad54b87f1fd96f738c45fd427c11e0951c64cda5487aaa3390d98625d889f"
+                    },
+                    "condition_on_rated": {
+                        "windows": 14232,
+                        "confusion": [
+                            [
+                                2935,
+                                4181
+                            ],
+                            [
+                                209,
+                                6907
+                            ]
+                        ],
+                        "accuracy": 0.691540191118606,
+                        "balanced_accuracy": 0.691540191118606,
+                        "auroc": 0.8452845952608677,
+                        "predictions_sha256": "5f0ad54b87f1fd96f738c45fd427c11e0951c64cda5487aaa3390d98625d889f"
+                    },
+                    "rating_above_four": {
+                        "windows": 14232,
+                        "confusion": [
+                            [
+                                2954,
+                                5348
+                            ],
+                            [
+                                190,
+                                5740
+                            ]
+                        ],
+                        "accuracy": 0.6108768971332209,
+                        "balanced_accuracy": 0.6618887015177066,
+                        "auroc": 0.8176022519208481,
+                        "predictions_sha256": "5f0ad54b87f1fd96f738c45fd427c11e0951c64cda5487aaa3390d98625d889f"
+                    }
+                },
+                "native_fir_uv": {
+                    "condition": {
+                        "windows": 14232,
+                        "confusion": [
+                            [
+                                5105,
+                                2011
+                            ],
+                            [
+                                1120,
+                                5996
+                            ]
+                        ],
+                        "accuracy": 0.7800028105677347,
+                        "balanced_accuracy": 0.7800028105677347,
+                        "auroc": 0.8613039328042074,
+                        "predictions_sha256": "15a4c09b31b04fcb91f4ae21d73b6e946bb28c0ae98eb2b22952afc254bbd33c"
+                    },
+                    "condition_on_rated": {
+                        "windows": 14232,
+                        "confusion": [
+                            [
+                                5105,
+                                2011
+                            ],
+                            [
+                                1120,
+                                5996
+                            ]
+                        ],
+                        "accuracy": 0.7800028105677347,
+                        "balanced_accuracy": 0.7800028105677347,
+                        "auroc": 0.8613039328042074,
+                        "predictions_sha256": "15a4c09b31b04fcb91f4ae21d73b6e946bb28c0ae98eb2b22952afc254bbd33c"
+                    },
+                    "rating_above_four": {
+                        "windows": 14232,
+                        "confusion": [
+                            [
+                                5311,
+                                2991
+                            ],
+                            [
+                                914,
+                                5016
+                            ]
+                        ],
+                        "accuracy": 0.7256183249016301,
+                        "balanced_accuracy": 0.7427969164056853,
+                        "auroc": 0.820329179705575,
+                        "predictions_sha256": "15a4c09b31b04fcb91f4ae21d73b6e946bb28c0ae98eb2b22952afc254bbd33c"
+                    }
+                },
+                "december_preprocess": {
+                    "condition": {
+                        "windows": 14232,
+                        "confusion": [
+                            [
+                                5845,
+                                1271
+                            ],
+                            [
+                                2330,
+                                4786
+                            ]
+                        ],
+                        "accuracy": 0.7469786396852164,
+                        "balanced_accuracy": 0.7469786396852164,
+                        "auroc": 0.8387061644645022,
+                        "predictions_sha256": "f111b15a191083d07b69e81e57ee1279969b73a144f0757b9be2442254b46160"
+                    },
+                    "condition_on_rated": {
+                        "windows": 14232,
+                        "confusion": [
+                            [
+                                5845,
+                                1271
+                            ],
+                            [
+                                2330,
+                                4786
+                            ]
+                        ],
+                        "accuracy": 0.7469786396852164,
+                        "balanced_accuracy": 0.7469786396852164,
+                        "auroc": 0.8387061644645022,
+                        "predictions_sha256": "f111b15a191083d07b69e81e57ee1279969b73a144f0757b9be2442254b46160"
+                    },
+                    "rating_above_four": {
+                        "windows": 14232,
+                        "confusion": [
+                            [
+                                6475,
+                                1827
+                            ],
+                            [
+                                1700,
+                                4230
+                            ]
+                        ],
+                        "accuracy": 0.7521781899943789,
+                        "balanced_accuracy": 0.7466273187183812,
+                        "auroc": 0.8359720610202626,
+                        "predictions_sha256": "f111b15a191083d07b69e81e57ee1279969b73a144f0757b9be2442254b46160"
+                    }
+                }
+            },
+            "64": {
+                "supplied": {
+                    "condition": {
+                        "windows": 7128,
+                        "confusion": [
+                            [
+                                1465,
+                                2099
+                            ],
+                            [
+                                106,
+                                3458
+                            ]
+                        ],
+                        "accuracy": 0.6906565656565656,
+                        "balanced_accuracy": 0.6906565656565656,
+                        "auroc": 0.844588837936668,
+                        "predictions_sha256": "0bee9a6ee9ff8b6c54f973584581eba9dae61b48c26b015cc0d97e3191e3d3ac"
+                    },
+                    "condition_on_rated": {
+                        "windows": 7128,
+                        "confusion": [
+                            [
+                                1465,
+                                2099
+                            ],
+                            [
+                                106,
+                                3458
+                            ]
+                        ],
+                        "accuracy": 0.6906565656565656,
+                        "balanced_accuracy": 0.6906565656565656,
+                        "auroc": 0.844588837936668,
+                        "predictions_sha256": "0bee9a6ee9ff8b6c54f973584581eba9dae61b48c26b015cc0d97e3191e3d3ac"
+                    },
+                    "rating_above_four": {
+                        "windows": 7128,
+                        "confusion": [
+                            [
+                                1474,
+                                2684
+                            ],
+                            [
+                                97,
+                                2873
+                            ]
+                        ],
+                        "accuracy": 0.6098484848484849,
+                        "balanced_accuracy": 0.6609187109187109,
+                        "auroc": 0.8166672335022505,
+                        "predictions_sha256": "0bee9a6ee9ff8b6c54f973584581eba9dae61b48c26b015cc0d97e3191e3d3ac"
+                    }
+                },
+                "native_fir_uv": {
+                    "condition": {
+                        "windows": 7128,
+                        "confusion": [
+                            [
+                                2553,
+                                1011
+                            ],
+                            [
+                                561,
+                                3003
+                            ]
+                        ],
+                        "accuracy": 0.7794612794612794,
+                        "balanced_accuracy": 0.7794612794612794,
+                        "auroc": 0.8603664308630639,
+                        "predictions_sha256": "e7a49c414ed99624b07c3c718ed373a7c0a50cb79eaeb43d943a2c0032ba8140"
+                    },
+                    "condition_on_rated": {
+                        "windows": 7128,
+                        "confusion": [
+                            [
+                                2553,
+                                1011
+                            ],
+                            [
+                                561,
+                                3003
+                            ]
+                        ],
+                        "accuracy": 0.7794612794612794,
+                        "balanced_accuracy": 0.7794612794612794,
+                        "auroc": 0.8603664308630639,
+                        "predictions_sha256": "e7a49c414ed99624b07c3c718ed373a7c0a50cb79eaeb43d943a2c0032ba8140"
+                    },
+                    "rating_above_four": {
+                        "windows": 7128,
+                        "confusion": [
+                            [
+                                2652,
+                                1506
+                            ],
+                            [
+                                462,
+                                2508
+                            ]
+                        ],
+                        "accuracy": 0.7239057239057239,
+                        "balanced_accuracy": 0.7411255411255411,
+                        "auroc": 0.81922119220099,
+                        "predictions_sha256": "e7a49c414ed99624b07c3c718ed373a7c0a50cb79eaeb43d943a2c0032ba8140"
+                    }
+                },
+                "december_preprocess": {
+                    "condition": {
+                        "windows": 7128,
+                        "confusion": [
+                            [
+                                2928,
+                                636
+                            ],
+                            [
+                                1171,
+                                2393
+                            ]
+                        ],
+                        "accuracy": 0.7464927048260381,
+                        "balanced_accuracy": 0.7464927048260381,
+                        "auroc": 0.8378560908372916,
+                        "predictions_sha256": "51d90ad3e1c9920469b0a52cd1f679d505a9c1815cd6a1a956c4a792a52deab9"
+                    },
+                    "condition_on_rated": {
+                        "windows": 7128,
+                        "confusion": [
+                            [
+                                2928,
+                                636
+                            ],
+                            [
+                                1171,
+                                2393
+                            ]
+                        ],
+                        "accuracy": 0.7464927048260381,
+                        "balanced_accuracy": 0.7464927048260381,
+                        "auroc": 0.8378560908372916,
+                        "predictions_sha256": "51d90ad3e1c9920469b0a52cd1f679d505a9c1815cd6a1a956c4a792a52deab9"
+                    },
+                    "rating_above_four": {
+                        "windows": 7128,
+                        "confusion": [
+                            [
+                                3251,
+                                907
+                            ],
+                            [
+                                848,
+                                2122
+                            ]
+                        ],
+                        "accuracy": 0.7537878787878788,
+                        "balanced_accuracy": 0.7481721981721982,
+                        "auroc": 0.8349675203210557,
+                        "predictions_sha256": "51d90ad3e1c9920469b0a52cd1f679d505a9c1815cd6a1a956c4a792a52deab9"
+                    }
+                }
+            }
+        },
+        "december": {
+            "32": {
+                "supplied": {
+                    "condition": {
+                        "windows": 11860,
+                        "confusion": [
+                            [
+                                1629,
+                                4301
+                            ],
+                            [
+                                185,
+                                5745
+                            ]
+                        ],
+                        "accuracy": 0.6217537942664418,
+                        "balanced_accuracy": 0.6217537942664418,
+                        "auroc": 0.7588292445023304,
+                        "predictions_sha256": "dbf63b2907147406daf37c0c36c28a1a5ff2b14587cc42b8d38baf842df2ea75"
+                    },
+                    "condition_on_rated": {
+                        "windows": 10674,
+                        "confusion": [
+                            [
+                                1349,
+                                3988
+                            ],
+                            [
+                                167,
+                                5170
+                            ]
+                        ],
+                        "accuracy": 0.6107363687464867,
+                        "balanced_accuracy": 0.6107363687464868,
+                        "auroc": 0.7536071936771688,
+                        "predictions_sha256": "bd7185dcc66485d567388ad1c4ad81671e68460aaf306d08c21f8cc65d664f9e"
+                    },
+                    "rating_above_four": {
+                        "windows": 10674,
+                        "confusion": [
+                            [
+                                881,
+                                4456
+                            ],
+                            [
+                                635,
+                                4702
+                            ]
+                        ],
+                        "accuracy": 0.5230466554243958,
+                        "balanced_accuracy": 0.5230466554243958,
+                        "auroc": 0.6330495135634161,
+                        "predictions_sha256": "bd7185dcc66485d567388ad1c4ad81671e68460aaf306d08c21f8cc65d664f9e"
+                    }
+                },
+                "native_fir_uv": {
+                    "condition": {
+                        "windows": 11860,
+                        "confusion": [
+                            [
+                                3694,
+                                2236
+                            ],
+                            [
+                                1087,
+                                4843
+                            ]
+                        ],
+                        "accuracy": 0.719814502529511,
+                        "balanced_accuracy": 0.719814502529511,
+                        "auroc": 0.7848423854468518,
+                        "predictions_sha256": "fc6498e518abba1b3206c6199be50116f370f16af5016833c2c9e30276f5474b"
+                    },
+                    "condition_on_rated": {
+                        "windows": 10674,
+                        "confusion": [
+                            [
+                                3223,
+                                2114
+                            ],
+                            [
+                                918,
+                                4419
+                            ]
+                        ],
+                        "accuracy": 0.7159452876147648,
+                        "balanced_accuracy": 0.7159452876147648,
+                        "auroc": 0.7838343221665797,
+                        "predictions_sha256": "4d7f7070a1421f808cbbfb23b617fe49d4aacaa24de452319b8c3f6c379cfb59"
+                    },
+                    "rating_above_four": {
+                        "windows": 10674,
+                        "confusion": [
+                            [
+                                2699,
+                                2638
+                            ],
+                            [
+                                1442,
+                                3895
+                            ]
+                        ],
+                        "accuracy": 0.6177627880831928,
+                        "balanced_accuracy": 0.6177627880831928,
+                        "auroc": 0.6482262458050816,
+                        "predictions_sha256": "4d7f7070a1421f808cbbfb23b617fe49d4aacaa24de452319b8c3f6c379cfb59"
+                    }
+                },
+                "december_preprocess": {
+                    "condition": {
+                        "windows": 11860,
+                        "confusion": [
+                            [
+                                4662,
+                                1268
+                            ],
+                            [
+                                2172,
+                                3758
+                            ]
+                        ],
+                        "accuracy": 0.7099494097807757,
+                        "balanced_accuracy": 0.7099494097807757,
+                        "auroc": 0.788533665672304,
+                        "predictions_sha256": "0d52394fbc21fc61d92c611447b4e1b377612849b4516f7559e85a3410c39eb7"
+                    },
+                    "condition_on_rated": {
+                        "windows": 10674,
+                        "confusion": [
+                            [
+                                4146,
+                                1191
+                            ],
+                            [
+                                1927,
+                                3410
+                            ]
+                        ],
+                        "accuracy": 0.707888326775342,
+                        "balanced_accuracy": 0.707888326775342,
+                        "auroc": 0.7827020729038557,
+                        "predictions_sha256": "2f34885c07a7bf1c6918a058022c59f2d48d96824b4f52cd85ef98f1bc19c071"
+                    },
+                    "rating_above_four": {
+                        "windows": 10674,
+                        "confusion": [
+                            [
+                                3730,
+                                1607
+                            ],
+                            [
+                                2343,
+                                2994
+                            ]
+                        ],
+                        "accuracy": 0.6299419149334833,
+                        "balanced_accuracy": 0.6299419149334833,
+                        "auroc": 0.6948298859598669,
+                        "predictions_sha256": "2f34885c07a7bf1c6918a058022c59f2d48d96824b4f52cd85ef98f1bc19c071"
+                    }
+                }
+            },
+            "64": {
+                "supplied": {
+                    "condition": {
+                        "windows": 5940,
+                        "confusion": [
+                            [
+                                808,
+                                2162
+                            ],
+                            [
+                                96,
+                                2874
+                            ]
+                        ],
+                        "accuracy": 0.6198653198653199,
+                        "balanced_accuracy": 0.6198653198653199,
+                        "auroc": 0.7613195932387851,
+                        "predictions_sha256": "e786801e3865f9573d4ab44b7b9dd5734678830e3a38fc9062e318d28c9b3d3b"
+                    },
+                    "condition_on_rated": {
+                        "windows": 5346,
+                        "confusion": [
+                            [
+                                668,
+                                2005
+                            ],
+                            [
+                                87,
+                                2586
+                            ]
+                        ],
+                        "accuracy": 0.6086793864571642,
+                        "balanced_accuracy": 0.6086793864571642,
+                        "auroc": 0.7558307437344725,
+                        "predictions_sha256": "d5f818fe2d6a993ea5bd471ed4ee133c43c005499354930baae96383a59d1a6b"
+                    },
+                    "rating_above_four": {
+                        "windows": 5346,
+                        "confusion": [
+                            [
+                                436,
+                                2237
+                            ],
+                            [
+                                319,
+                                2354
+                            ]
+                        ],
+                        "accuracy": 0.5218855218855218,
+                        "balanced_accuracy": 0.5218855218855218,
+                        "auroc": 0.635166353647461,
+                        "predictions_sha256": "d5f818fe2d6a993ea5bd471ed4ee133c43c005499354930baae96383a59d1a6b"
+                    }
+                },
+                "native_fir_uv": {
+                    "condition": {
+                        "windows": 5940,
+                        "confusion": [
+                            [
+                                1848,
+                                1122
+                            ],
+                            [
+                                553,
+                                2417
+                            ]
+                        ],
+                        "accuracy": 0.718013468013468,
+                        "balanced_accuracy": 0.718013468013468,
+                        "auroc": 0.7846974231654367,
+                        "predictions_sha256": "dff6a2ff2e60d09a10de8d0b50cbd135c78f33d8014af8a2df9ba07f61037f93"
+                    },
+                    "condition_on_rated": {
+                        "windows": 5346,
+                        "confusion": [
+                            [
+                                1609,
+                                1064
+                            ],
+                            [
+                                467,
+                                2206
+                            ]
+                        ],
+                        "accuracy": 0.7136176580621025,
+                        "balanced_accuracy": 0.7136176580621025,
+                        "auroc": 0.7836481650132563,
+                        "predictions_sha256": "33c41b20888771e6ba329ba49535c32904c2c1e07c5f7c6f3cc5a6f7f93a52ea"
+                    },
+                    "rating_above_four": {
+                        "windows": 5346,
+                        "confusion": [
+                            [
+                                1350,
+                                1323
+                            ],
+                            [
+                                726,
+                                1947
+                            ]
+                        ],
+                        "accuracy": 0.6167227833894501,
+                        "balanced_accuracy": 0.6167227833894501,
+                        "auroc": 0.6475454829572135,
+                        "predictions_sha256": "33c41b20888771e6ba329ba49535c32904c2c1e07c5f7c6f3cc5a6f7f93a52ea"
+                    }
+                },
+                "december_preprocess": {
+                    "condition": {
+                        "windows": 5940,
+                        "confusion": [
+                            [
+                                2344,
+                                626
+                            ],
+                            [
+                                1089,
+                                1881
+                            ]
+                        ],
+                        "accuracy": 0.7112794612794613,
+                        "balanced_accuracy": 0.7112794612794613,
+                        "auroc": 0.7882463807547982,
+                        "predictions_sha256": "eabda36238a1bdf1c90fd4097c146e2b4f1dc9662c4e366d898d73f92aa9d8d2"
+                    },
+                    "condition_on_rated": {
+                        "windows": 5346,
+                        "confusion": [
+                            [
+                                2084,
+                                589
+                            ],
+                            [
+                                963,
+                                1710
+                            ]
+                        ],
+                        "accuracy": 0.7096894874672652,
+                        "balanced_accuracy": 0.7096894874672652,
+                        "auroc": 0.782326948245392,
+                        "predictions_sha256": "4baa116e3ffc90a6a1015408f23fc730d563a9bbd393a11bc490f3d5dc815652"
+                    },
+                    "rating_above_four": {
+                        "windows": 5346,
+                        "confusion": [
+                            [
+                                1872,
+                                801
+                            ],
+                            [
+                                1175,
+                                1498
+                            ]
+                        ],
+                        "accuracy": 0.6303778526000748,
+                        "balanced_accuracy": 0.6303778526000748,
+                        "auroc": 0.6938330667806496,
+                        "predictions_sha256": "4baa116e3ffc90a6a1015408f23fc730d563a9bbd393a11bc490f3d5dc815652"
+                    }
+                }
+            }
+        }
+    },
+    "december_neuralbench": {
+        "windows": 11860,
+        "confusion": [
+            [
+                4662,
+                1268
+            ],
+            [
+                2172,
+                3758
+            ]
+        ],
+        "sklearn": {
+            "acc": 0.7099494097807757,
+            "bal_acc": 0.7099494097807757,
+            "auroc": 0.7885336372348564
+        },
+        "neuralbench": {
+            "47": {
+                "acc": 0.7099494338035583,
+                "bal_acc": 0.7099494338035583,
+                "auroc": 0.7885336875915527
+            },
+            "256": {
+                "acc": 0.7099494338035583,
+                "bal_acc": 0.7099494338035583,
+                "auroc": 0.7885336875915527
+            }
+        },
+        "sklearn_auroc_per_class_by_batch": {
+            "47": [
+                0.788533665672304,
+                0.7885336372348564
+            ],
+            "256": [
+                0.788533665672304,
+                0.7885336372348564
+            ]
+        }
+    },
+    "archive_rating_bounds": {
+        "missing_subjects": [
+            5,
+            24,
+            42
+        ],
+        "mixed_subject_count": 41,
+        "both_low_subjects": [
+            25,
+            27,
+            35
+        ],
+        "both_high_subjects": [
+            22
+        ],
+        "nine_mixed_min_true_positives": 2422,
+        "seven_mixed_plus_two_extremes_min_false_positives": 881
+    }
+}

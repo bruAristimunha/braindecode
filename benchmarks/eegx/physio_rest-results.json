@@ -1,0 +1,163 @@
+{
+    "observed": {
+        "test_subjects": [
+            "Schalk2004Bci2000/S004",
+            "Schalk2004Bci2000/S005",
+            "Schalk2004Bci2000/S008",
+            "Schalk2004Bci2000/S011",
+            "Schalk2004Bci2000/S012",
+            "Schalk2004Bci2000/S014",
+            "Schalk2004Bci2000/S021",
+            "Schalk2004Bci2000/S029",
+            "Schalk2004Bci2000/S033",
+            "Schalk2004Bci2000/S046",
+            "Schalk2004Bci2000/S049",
+            "Schalk2004Bci2000/S053",
+            "Schalk2004Bci2000/S065",
+            "Schalk2004Bci2000/S068",
+            "Schalk2004Bci2000/S081",
+            "Schalk2004Bci2000/S083",
+            "Schalk2004Bci2000/S088",
+            "Schalk2004Bci2000/S095",
+            "Schalk2004Bci2000/S096",
+            "Schalk2004Bci2000/S103",
+            "Schalk2004Bci2000/S104",
+            "Schalk2004Bci2000/S105"
+        ],
+        "windows": 3872,
+        "confusion": [
+            [
+                6,
+                0,
+                4,
+                1,
+                493
+            ],
+            [
+                8,
+                5,
+                2,
+                1,
+                482
+            ],
+            [
+                5,
+                3,
+                0,
+                2,
+                492
+            ],
+            [
+                5,
+                3,
+                2,
+                1,
+                487
+            ],
+            [
+                6,
+                2,
+                3,
+                3,
+                1856
+            ]
+        ],
+        "acc": 0.48243802785873413,
+        "neuralbench_bal_acc": 0.20329326391220093,
+        "sklearn_bal_acc": 0.2032932647319607,
+        "weighted_f1": 0.32157136520000196,
+        "targets_sha256": "7a1d713d0def83e1c37676ef2acae81771641414bcff5ad4dfb28c49b2781ae9",
+        "predictions_sha256": "1513c6fb41a988bdfbda313d621b2e4a3e8b05ed7bd521e781c2f1e63d4a1628"
+    },
+    "permuted": {
+        "test_subjects": [
+            "Schalk2004Bci2000/S004",
+            "Schalk2004Bci2000/S005",
+            "Schalk2004Bci2000/S008",
+            "Schalk2004Bci2000/S011",
+            "Schalk2004Bci2000/S012",
+            "Schalk2004Bci2000/S014",
+            "Schalk2004Bci2000/S021",
+            "Schalk2004Bci2000/S029",
+            "Schalk2004Bci2000/S033",
+            "Schalk2004Bci2000/S046",
+            "Schalk2004Bci2000/S049",
+            "Schalk2004Bci2000/S053",
+            "Schalk2004Bci2000/S065",
+            "Schalk2004Bci2000/S068",
+            "Schalk2004Bci2000/S081",
+            "Schalk2004Bci2000/S083",
+            "Schalk2004Bci2000/S088",
+            "Schalk2004Bci2000/S095",
+            "Schalk2004Bci2000/S096",
+            "Schalk2004Bci2000/S103",
+            "Schalk2004Bci2000/S104",
+            "Schalk2004Bci2000/S105"
+        ],
+        "windows": 3872,
+        "confusion": [
+            [
+                0,
+                0,
+                0,
+                0,
+                504
+            ],
+            [
+                0,
+                0,
+                0,
+                0,
+                498
+            ],
+            [
+                0,
+                0,
+                0,
+                0,
+                502
+            ],
+            [
+                0,
+                0,
+                0,
+                0,
+                498
+            ],
+            [
+                0,
+                0,
+                0,
+                0,
+                1870
+            ]
+        ],
+        "acc": 0.4829545319080353,
+        "neuralbench_bal_acc": 0.20000000298023224,
+        "sklearn_bal_acc": 0.2,
+        "weighted_f1": 0.3145680947405085,
+        "targets_sha256": "7a1d713d0def83e1c37676ef2acae81771641414bcff5ad4dfb28c49b2781ae9",
+        "predictions_sha256": "3e8953e0d38a1c6d6d88cb1740038d6cbde5ee79856d6886f320596c06f92ee9"
+    },
+    "protocol": {
+        "seconds": 2.0,
+        "windows_per_split": {
+            "train": 13236,
+            "test": 3872,
+            "val": 1914
+        },
+        "validation_subjects": [
+            "Schalk2004Bci2000/S003",
+            "Schalk2004Bci2000/S013",
+            "Schalk2004Bci2000/S019",
+            "Schalk2004Bci2000/S034",
+            "Schalk2004Bci2000/S055",
+            "Schalk2004Bci2000/S056",
+            "Schalk2004Bci2000/S058",
+            "Schalk2004Bci2000/S066",
+            "Schalk2004Bci2000/S072",
+            "Schalk2004Bci2000/S084",
+            "Schalk2004Bci2000/S093"
+        ]
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "sklearn": "1.5.2",
+    "python": "3.12.3",
+    "weights": {
+        "TUAB_Axon": {
+            "balanced_accuracy": 0.8700731809140247,
+            "auroc": 0.9492287874694987,
+            "confusion": [
+                [
+                    778,
+                    169
+                ],
+                [
+                    77,
+                    869
+                ]
+            ],
+            "features_sha256": "e2e66b1bae2db7b52eec652b316758ac30a718b802f32fbd85c56988cf940034"
+        },
+        "TUABmodel_last": {
+            "balanced_accuracy": 0.870053088533725,
+            "auroc": 0.9353873699297437,
+            "confusion": [
+                [
+                    814,
+                    133
+                ],
+                [
+                    113,
+                    833
+                ]
+            ],
+            "features_sha256": "e9f3252bafbbe39a18d96524468b26066acced41bd3bf91062fb0023a85deabd"
+        }
+    }
+}

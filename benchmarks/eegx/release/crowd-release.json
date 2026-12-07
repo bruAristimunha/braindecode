@@ -1,0 +1,77 @@
+{
+    "bundle_sha256": "fb9e5a4bb12a5de6cf676e41ee01b6c598056bdde8d378a4c559cb0e2dd34155",
+    "checkpoint_sha256": "48b3bd9821267fbb607f59c53d069f2c2075be72eebd6fe7dbb43f7c6994abf2",
+    "target": "Crowdsource",
+    "system": "Linux",
+    "machine": "x86_64",
+    "torch": "2.10.0+cpu",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.5",
+    "python": "3.12.3",
+    "eeg2rep_train_windows": 10403,
+    "eeg2rep_test": {
+        "windows": 1893,
+        "confusion": [
+            [
+                777,
+                170
+            ],
+            [
+                77,
+                869
+            ]
+        ],
+        "accuracy": 0.8695192815636555,
+        "balanced_accuracy": 0.869545197809484,
+        "auroc": 0.9493861777818458,
+        "predictions_sha256": "4e0eca13926c9f0be3f4befb1c29fda1ef0f31dde673f16ba2f09807770c0beb"
+    },
+    "waveform_match": {
+        "matched": 0,
+        "old_total": 12296,
+        "flat_total": 12289,
+        "unique_matches": 0,
+        "equal_labels": 0,
+        "test_subject_counts_on_matches": {},
+        "test_windows_matched": 0
+    },
+    "monster_fold_0": {
+        "test_subjects": [
+            1,
+            5,
+            10
+        ],
+        "windows": 2833,
+        "confusion": [
+            [
+                874,
+                543
+            ],
+            [
+                99,
+                1317
+            ]
+        ],
+        "accuracy": 0.7733851041298976,
+        "balanced_accuracy": 0.7734403968757102,
+        "auroc": 0.8385928136550123,
+        "predictions_sha256": "e5df95dda95b8fb9239510773daac4cc09e8c7bc63722b2c1e78bebeb6e7a590"
+    },
+    "monster_bundled": {
+        "windows": 2834,
+        "confusion": [
+            [
+                1034,
+                383
+            ],
+            [
+                843,
+                574
+            ]
+        ],
+        "accuracy": 0.5673959068454482,
+        "balanced_accuracy": 0.5673959068454482,
+        "auroc": 0.6672321029698354,
+        "predictions_sha256": "fcbbf2f0ef632917b7bc5a8c81d9caf72e4fb35c959ae09e6fb8b349d4e5c48e"
+    }
+}

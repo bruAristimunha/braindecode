@@ -1,0 +1,24 @@
+{
+    "torch": "1.9.1+cpu",
+    "sklearn": "1.5.2",
+    "scipy": "1.13.1",
+    "numpy": "1.26.4",
+    "python": "3.9.23",
+    "device": "cpu",
+    "checkpoint_sha256": "5abb5fa4276688b3545a0a470186db7775a0a35d23918d2d4656d05ba50746bb",
+    "readout_sha256": "87deb604f3ca53b4abec6828c93b02459bfd262e4dc0176e41a1f1c074c51be0",
+    "windows": 1893,
+    "confusion": [
+        [
+            814,
+            133
+        ],
+        [
+            113,
+            833
+        ]
+    ],
+    "accuracy": 0.8700475435816165,
+    "auroc": 0.9353873699297437,
+    "balanced_accuracy": 0.870053088533725
+}

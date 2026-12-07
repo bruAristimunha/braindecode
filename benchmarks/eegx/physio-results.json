@@ -1,0 +1,141 @@
+{
+    "observed": {
+        "test_subjects": [
+            "Schalk2004Bci2000/S004",
+            "Schalk2004Bci2000/S005",
+            "Schalk2004Bci2000/S008",
+            "Schalk2004Bci2000/S011",
+            "Schalk2004Bci2000/S012",
+            "Schalk2004Bci2000/S014",
+            "Schalk2004Bci2000/S021",
+            "Schalk2004Bci2000/S029",
+            "Schalk2004Bci2000/S033",
+            "Schalk2004Bci2000/S046",
+            "Schalk2004Bci2000/S049",
+            "Schalk2004Bci2000/S053",
+            "Schalk2004Bci2000/S065",
+            "Schalk2004Bci2000/S068",
+            "Schalk2004Bci2000/S081",
+            "Schalk2004Bci2000/S083",
+            "Schalk2004Bci2000/S088",
+            "Schalk2004Bci2000/S095",
+            "Schalk2004Bci2000/S096",
+            "Schalk2004Bci2000/S103",
+            "Schalk2004Bci2000/S104",
+            "Schalk2004Bci2000/S105"
+        ],
+        "windows": 2002,
+        "confusion": [
+            [
+                190,
+                89,
+                145,
+                80
+            ],
+            [
+                173,
+                117,
+                132,
+                76
+            ],
+            [
+                161,
+                93,
+                152,
+                96
+            ],
+            [
+                170,
+                91,
+                132,
+                105
+            ]
+        ],
+        "acc": 0.28171828389167786,
+        "neuralbench_bal_acc": 0.2813890278339386,
+        "sklearn_bal_acc": 0.28138902603394034,
+        "weighted_f1": 0.27820952188137,
+        "targets_sha256": "3e677c8b59b900e9519b0fb03400886bb44d52596cfee8ac9167d87a908019bb",
+        "predictions_sha256": "ec34802b000c199cec429e100268f41804173ca657679749202be3455b2efc4b"
+    },
+    "permuted": {
+        "test_subjects": [
+            "Schalk2004Bci2000/S004",
+            "Schalk2004Bci2000/S005",
+            "Schalk2004Bci2000/S008",
+            "Schalk2004Bci2000/S011",
+            "Schalk2004Bci2000/S012",
+            "Schalk2004Bci2000/S014",
+            "Schalk2004Bci2000/S021",
+            "Schalk2004Bci2000/S029",
+            "Schalk2004Bci2000/S033",
+            "Schalk2004Bci2000/S046",
+            "Schalk2004Bci2000/S049",
+            "Schalk2004Bci2000/S053",
+            "Schalk2004Bci2000/S065",
+            "Schalk2004Bci2000/S068",
+            "Schalk2004Bci2000/S081",
+            "Schalk2004Bci2000/S083",
+            "Schalk2004Bci2000/S088",
+            "Schalk2004Bci2000/S095",
+            "Schalk2004Bci2000/S096",
+            "Schalk2004Bci2000/S103",
+            "Schalk2004Bci2000/S104",
+            "Schalk2004Bci2000/S105"
+        ],
+        "windows": 2002,
+        "confusion": [
+            [
+                104,
+                181,
+                157,
+                62
+            ],
+            [
+                114,
+                176,
+                152,
+                56
+            ],
+            [
+                108,
+                184,
+                146,
+                64
+            ],
+            [
+                109,
+                194,
+                131,
+                64
+            ]
+        ],
+        "acc": 0.24475523829460144,
+        "neuralbench_bal_acc": 0.24477839469909668,
+        "sklearn_bal_acc": 0.24477839264475854,
+        "weighted_f1": 0.2368720526258612,
+        "targets_sha256": "3e677c8b59b900e9519b0fb03400886bb44d52596cfee8ac9167d87a908019bb",
+        "predictions_sha256": "54d054bc9459ce9bb3ce50ad182895d06ae95f7dea7cabd44134b802a0c18e5c"
+    },
+    "protocol": {
+        "seconds": 2.0,
+        "windows_per_split": {
+            "train": 6846,
+            "test": 2002,
+            "val": 990
+        },
+        "validation_subjects": [
+            "Schalk2004Bci2000/S003",
+            "Schalk2004Bci2000/S013",
+            "Schalk2004Bci2000/S019",
+            "Schalk2004Bci2000/S034",
+            "Schalk2004Bci2000/S055",
+            "Schalk2004Bci2000/S056",
+            "Schalk2004Bci2000/S058",
+            "Schalk2004Bci2000/S066",
+            "Schalk2004Bci2000/S072",
+            "Schalk2004Bci2000/S084",
+            "Schalk2004Bci2000/S093"
+        ]
+    }
+}

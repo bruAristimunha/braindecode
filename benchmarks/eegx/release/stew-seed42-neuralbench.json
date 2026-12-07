@@ -1,0 +1,60 @@
+{
+    "torch": "2.10.0+cpu",
+    "braindecode": "2.1.0",
+    "windows": 5346,
+    "stage_max_abs": {
+        "tokenizer": 0.0009765625,
+        "projection_norm": 7.450580596923828e-07,
+        "spatiotemporal_tokens": 1.1920928955078125e-06,
+        "block_1": 1.1920928955078125e-06,
+        "block_2": 1.6689300537109375e-06,
+        "block_3": 2.384185791015625e-06,
+        "block_4": 8.687376976013184e-06,
+        "pooled": 1.9371509552001953e-06,
+        "logits": 1.1324882507324219e-06
+    },
+    "braindecode_changed_decisions": 0,
+    "braindecode_max_abs_probability": 1.7285346984863281e-06,
+    "neuralbench_changed_decisions": 0,
+    "neuralbench_max_abs_logit": 3.471970558166504e-06,
+    "scores": {
+        "windows": 5346,
+        "confusion": [
+            [
+                1901,
+                772
+            ],
+            [
+                280,
+                2393
+            ]
+        ],
+        "sklearn": {
+            "acc": 0.8032173587729143,
+            "bal_acc": 0.8032173587729143,
+            "auroc": 0.8837934568699004
+        },
+        "neuralbench": {
+            "47": {
+                "acc": 0.803217351436615,
+                "bal_acc": 0.803217351436615,
+                "auroc": 0.8837934732437134
+            },
+            "256": {
+                "acc": 0.803217351436615,
+                "bal_acc": 0.803217351436615,
+                "auroc": 0.8837934732437134
+            }
+        },
+        "sklearn_auroc_per_class_by_batch": {
+            "47": [
+                0.883793526849602,
+                0.8837933868901986
+            ],
+            "256": [
+                0.883793526849602,
+                0.8837933868901986
+            ]
+        }
+    }
+}

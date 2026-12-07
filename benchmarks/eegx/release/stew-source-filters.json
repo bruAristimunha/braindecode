@@ -1,0 +1,924 @@
+{
+    "source_split": {
+        "train": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            16,
+            17,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            31,
+            33,
+            34,
+            35,
+            36,
+            38,
+            39,
+            40,
+            41,
+            45,
+            46,
+            48
+        ],
+        "val": [
+            18,
+            19,
+            37,
+            43
+        ],
+        "test": [
+            5,
+            9,
+            14,
+            15,
+            30,
+            32,
+            42,
+            44,
+            47
+        ]
+    },
+    "groups": {
+        "selection": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            10,
+            12,
+            13,
+            16,
+            18,
+            19,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            29,
+            31,
+            33,
+            34,
+            36,
+            37,
+            38,
+            40,
+            45,
+            46,
+            48
+        ],
+        "source_test": [
+            5,
+            9,
+            14,
+            15,
+            30,
+            32,
+            42,
+            44,
+            47
+        ],
+        "public_test": [
+            8,
+            11,
+            14,
+            17,
+            20,
+            27,
+            28,
+            30,
+            35,
+            39,
+            41,
+            43
+        ]
+    },
+    "adjustable": [
+        "emotiv_30",
+        "emotiv_15",
+        "emotiv_60",
+        "fir_0.5_45",
+        "fir_0.25_45",
+        "fir_1_45",
+        "fir_0.5_40",
+        "fir_0.5_50"
+    ],
+    "selected": "emotiv_30",
+    "scores": {
+        "emotiv_30": {
+            "selection": {
+                "windows": 17226,
+                "confusion": [
+                    [
+                        7753,
+                        860
+                    ],
+                    [
+                        870,
+                        7743
+                    ]
+                ],
+                "accuracy": 0.8995704168117962,
+                "balanced_accuracy": 0.8995704168117962,
+                "auroc": 0.9623565702087743,
+                "predictions_sha256": "a8183a48a33fd02f076aa155a58a710ceff06b8bab2efacc8ced5694c42207d6"
+            },
+            "source_test": {
+                "windows": 5346,
+                "confusion": [
+                    [
+                        2144,
+                        529
+                    ],
+                    [
+                        221,
+                        2452
+                    ]
+                ],
+                "accuracy": 0.8597081930415263,
+                "balanced_accuracy": 0.8597081930415265,
+                "auroc": 0.939191698056062,
+                "predictions_sha256": "dd0fcd3b2409c3631b2071b4f0b457043705a184eb61d13af1fb3e9f7495037f"
+            },
+            "public_test": {
+                "windows": 7128,
+                "confusion": [
+                    [
+                        3048,
+                        516
+                    ],
+                    [
+                        210,
+                        3354
+                    ]
+                ],
+                "accuracy": 0.8981481481481481,
+                "balanced_accuracy": 0.8981481481481481,
+                "auroc": 0.9536417454253219,
+                "predictions_sha256": "f3fdae803ac681e2f44f7efee8e05a47ed367e4e96816298810937428f62d679"
+            }
+        },
+        "emotiv_15": {
+            "selection": {
+                "windows": 17226,
+                "confusion": [
+                    [
+                        7594,
+                        1019
+                    ],
+                    [
+                        894,
+                        7719
+                    ]
+                ],
+                "accuracy": 0.8889469406710786,
+                "balanced_accuracy": 0.8889469406710786,
+                "auroc": 0.9559616538221454,
+                "predictions_sha256": "7bff698675e36f04a832bd58d4dcd3bc274e7d1fff7ff5081a1869ab2b6d0fd5"
+            },
+            "source_test": {
+                "windows": 5346,
+                "confusion": [
+                    [
+                        2111,
+                        562
+                    ],
+                    [
+                        246,
+                        2427
+                    ]
+                ],
+                "accuracy": 0.8488589599700711,
+                "balanced_accuracy": 0.8488589599700711,
+                "auroc": 0.9324457247930666,
+                "predictions_sha256": "2f2ff37668e833e47c06de023cb4534f92348dfbbd75e802f0639c0a3374d8d0"
+            },
+            "public_test": {
+                "windows": 7128,
+                "confusion": [
+                    [
+                        3034,
+                        530
+                    ],
+                    [
+                        223,
+                        3341
+                    ]
+                ],
+                "accuracy": 0.8943602693602694,
+                "balanced_accuracy": 0.8943602693602694,
+                "auroc": 0.951639674271081,
+                "predictions_sha256": "745f89faa09d809413f3ad6ebc6c6e47855ef2630b99866ec178a517948e2b73"
+            }
+        },
+        "emotiv_60": {
+            "selection": {
+                "windows": 17226,
+                "confusion": [
+                    [
+                        7736,
+                        877
+                    ],
+                    [
+                        862,
+                        7751
+                    ]
+                ],
+                "accuracy": 0.8990479507720887,
+                "balanced_accuracy": 0.8990479507720888,
+                "auroc": 0.9623478890645202,
+                "predictions_sha256": "0da58825b952e755275c58752baa58e836840ab82f8c95d734c7a4b355b729ca"
+            },
+            "source_test": {
+                "windows": 5346,
+                "confusion": [
+                    [
+                        2129,
+                        544
+                    ],
+                    [
+                        211,
+                        2462
+                    ]
+                ],
+                "accuracy": 0.8587729143284699,
+                "balanced_accuracy": 0.8587729143284699,
+                "auroc": 0.9385368280076681,
+                "predictions_sha256": "96f02a2c3aada0d593db4f65bd11fa887721664364ac52ef3e18bed7870a6dc7"
+            },
+            "public_test": {
+                "windows": 7128,
+                "confusion": [
+                    [
+                        3044,
+                        520
+                    ],
+                    [
+                        212,
+                        3352
+                    ]
+                ],
+                "accuracy": 0.8973063973063973,
+                "balanced_accuracy": 0.8973063973063973,
+                "auroc": 0.9536184028210778,
+                "predictions_sha256": "4f4feaf84eb49731650ce36661f6b5e8b4eb575f822a644051d4f4b02e8ae279"
+            }
+        },
+        "fir_0.5_45": {
+            "selection": {
+                "windows": 17226,
+                "confusion": [
+                    [
+                        5612,
+                        3001
+                    ],
+                    [
+                        1601,
+                        7012
+                    ]
+                ],
+                "accuracy": 0.7328456983629398,
+                "balanced_accuracy": 0.7328456983629398,
+                "auroc": 0.8081095812211968,
+                "predictions_sha256": "bb0732f9809bbb4eeb1e85a0a8ba02a24544615428315d16c326dd021517b5ee"
+            },
+            "source_test": {
+                "windows": 5346,
+                "confusion": [
+                    [
+                        1387,
+                        1286
+                    ],
+                    [
+                        451,
+                        2222
+                    ]
+                ],
+                "accuracy": 0.6750841750841751,
+                "balanced_accuracy": 0.6750841750841751,
+                "auroc": 0.7516770285610956,
+                "predictions_sha256": "6205409966d2441d0ea53d5edb858b00305846015e8edb487b647f5ea2b4f9a7"
+            },
+            "public_test": {
+                "windows": 7128,
+                "confusion": [
+                    [
+                        2553,
+                        1011
+                    ],
+                    [
+                        561,
+                        3003
+                    ]
+                ],
+                "accuracy": 0.7794612794612794,
+                "balanced_accuracy": 0.7794612794612794,
+                "auroc": 0.8603664308630639,
+                "predictions_sha256": "e7a49c414ed99624b07c3c718ed373a7c0a50cb79eaeb43d943a2c0032ba8140"
+            }
+        },
+        "fir_0.25_45": {
+            "selection": {
+                "windows": 17226,
+                "confusion": [
+                    [
+                        6874,
+                        1739
+                    ],
+                    [
+                        3634,
+                        4979
+                    ]
+                ],
+                "accuracy": 0.6880877742946708,
+                "balanced_accuracy": 0.6880877742946708,
+                "auroc": 0.764178954024296,
+                "predictions_sha256": "166c22ad67d9e938612156df92015a45a6af512e2ad0028858cbfaeaad838c24"
+            },
+            "source_test": {
+                "windows": 5346,
+                "confusion": [
+                    [
+                        1873,
+                        800
+                    ],
+                    [
+                        1134,
+                        1539
+                    ]
+                ],
+                "accuracy": 0.6382341937897493,
+                "balanced_accuracy": 0.6382341937897493,
+                "auroc": 0.6885627554871434,
+                "predictions_sha256": "b11c919a9b9b1eb1e9a49966cca44cc18cf0a187d69a7ad46d2f19e8360168ba"
+            },
+            "public_test": {
+                "windows": 7128,
+                "confusion": [
+                    [
+                        3064,
+                        500
+                    ],
+                    [
+                        1434,
+                        2130
+                    ]
+                ],
+                "accuracy": 0.728675645342312,
+                "balanced_accuracy": 0.728675645342312,
+                "auroc": 0.8263924316112868,
+                "predictions_sha256": "149e6fd3137fee0f57ec1299062aad810c4bdc3257a2d4f74f894f5efe1a6425"
+            }
+        },
+        "fir_1_45": {
+            "selection": {
+                "windows": 17226,
+                "confusion": [
+                    [
+                        4030,
+                        4583
+                    ],
+                    [
+                        598,
+                        8015
+                    ]
+                ],
+                "accuracy": 0.6992337164750958,
+                "balanced_accuracy": 0.6992337164750958,
+                "auroc": 0.8172639826374959,
+                "predictions_sha256": "bb0d3a86105222e86a06b98f6a6991349449e8a99c2e41bf62074c3b31d26bbe"
+            },
+            "source_test": {
+                "windows": 5346,
+                "confusion": [
+                    [
+                        1019,
+                        1654
+                    ],
+                    [
+                        136,
+                        2537
+                    ]
+                ],
+                "accuracy": 0.6651702207257763,
+                "balanced_accuracy": 0.6651702207257763,
+                "auroc": 0.7492030361673294,
+                "predictions_sha256": "e9cd21b877b2e2dee476eef52e8dc7457164e5ec22c7b691c1568c2c9d201d97"
+            },
+            "public_test": {
+                "windows": 7128,
+                "confusion": [
+                    [
+                        1913,
+                        1651
+                    ],
+                    [
+                        158,
+                        3406
+                    ]
+                ],
+                "accuracy": 0.7462121212121212,
+                "balanced_accuracy": 0.7462121212121212,
+                "auroc": 0.8588264094366789,
+                "predictions_sha256": "d0b5d2e25ebc653a661f88a324ba095e51859feded9b8ba14a6ebe041e3b9083"
+            }
+        },
+        "fir_0.5_40": {
+            "selection": {
+                "windows": 17226,
+                "confusion": [
+                    [
+                        5294,
+                        3319
+                    ],
+                    [
+                        1439,
+                        7174
+                    ]
+                ],
+                "accuracy": 0.7237896203413445,
+                "balanced_accuracy": 0.7237896203413445,
+                "auroc": 0.801517391223409,
+                "predictions_sha256": "4d34013eeafaafcd4a3172eedb0527b0223f888cceef5dab984d0683fa65b6f3"
+            },
+            "source_test": {
+                "windows": 5346,
+                "confusion": [
+                    [
+                        1315,
+                        1358
+                    ],
+                    [
+                        415,
+                        2258
+                    ]
+                ],
+                "accuracy": 0.6683501683501684,
+                "balanced_accuracy": 0.6683501683501684,
+                "auroc": 0.7519437212042275,
+                "predictions_sha256": "2aa3c2fba9ce1d302f5fd098aa3c14956fa12cc0945649690a5db46ec7118cc6"
+            },
+            "public_test": {
+                "windows": 7128,
+                "confusion": [
+                    [
+                        2460,
+                        1104
+                    ],
+                    [
+                        480,
+                        3084
+                    ]
+                ],
+                "accuracy": 0.7777777777777778,
+                "balanced_accuracy": 0.7777777777777777,
+                "auroc": 0.859128761111552,
+                "predictions_sha256": "2885be729d32f78e232abc90e938d147dcf1637d23af7bb14f89aa2dedf21efd"
+            }
+        },
+        "fir_0.5_50": {
+            "selection": {
+                "windows": 17226,
+                "confusion": [
+                    [
+                        5630,
+                        2983
+                    ],
+                    [
+                        1537,
+                        7076
+                    ]
+                ],
+                "accuracy": 0.7376059445024963,
+                "balanced_accuracy": 0.7376059445024963,
+                "auroc": 0.8127236363523132,
+                "predictions_sha256": "17d6b6c13d0b4d53d0ade0954f12d24bacee65f3e766614be845631ea92577e9"
+            },
+            "source_test": {
+                "windows": 5346,
+                "confusion": [
+                    [
+                        1372,
+                        1301
+                    ],
+                    [
+                        436,
+                        2237
+                    ]
+                ],
+                "accuracy": 0.6750841750841751,
+                "balanced_accuracy": 0.6750841750841751,
+                "auroc": 0.7532609491290956,
+                "predictions_sha256": "5a223bb84092173e82902839c5c0b3c8161ace791c94a9ebed6c5a01639490c7"
+            },
+            "public_test": {
+                "windows": 7128,
+                "confusion": [
+                    [
+                        2543,
+                        1021
+                    ],
+                    [
+                        545,
+                        3019
+                    ]
+                ],
+                "accuracy": 0.7803030303030303,
+                "balanced_accuracy": 0.7803030303030303,
+                "auroc": 0.858395378211596,
+                "predictions_sha256": "89a17e178924c31a357de43add532ae866f8ff9b41c68849ebe8a1289d3b39ca"
+            }
+        },
+        "public": {
+            "selection": {
+                "windows": 17226,
+                "confusion": [
+                    [
+                        2882,
+                        5731
+                    ],
+                    [
+                        397,
+                        8216
+                    ]
+                ],
+                "accuracy": 0.6442586787414374,
+                "balanced_accuracy": 0.6442586787414373,
+                "auroc": 0.7948455409430599,
+                "predictions_sha256": "1ac7135a194cb7d75adb7027560d10497b187b8db67331fcdb875dd375a18838"
+            },
+            "source_test": {
+                "windows": 5346,
+                "confusion": [
+                    [
+                        817,
+                        1856
+                    ],
+                    [
+                        127,
+                        2546
+                    ]
+                ],
+                "accuracy": 0.6290684624017957,
+                "balanced_accuracy": 0.6290684624017957,
+                "auroc": 0.7344830858361224,
+                "predictions_sha256": "3e44ace98104673be44458a67a21c60bc717120946f9b26737e24f4a4ce2e486"
+            },
+            "public_test": {
+                "windows": 7128,
+                "confusion": [
+                    [
+                        1465,
+                        2099
+                    ],
+                    [
+                        106,
+                        3458
+                    ]
+                ],
+                "accuracy": 0.6906565656565656,
+                "balanced_accuracy": 0.6906565656565656,
+                "auroc": 0.844588837936668,
+                "predictions_sha256": "0bee9a6ee9ff8b6c54f973584581eba9dae61b48c26b015cc0d97e3191e3d3ac"
+            }
+        },
+        "without_slew_clipping": {
+            "selection": {
+                "windows": 17226,
+                "confusion": [
+                    [
+                        7711,
+                        902
+                    ],
+                    [
+                        869,
+                        7744
+                    ]
+                ],
+                "accuracy": 0.8971902937420179,
+                "balanced_accuracy": 0.8971902937420179,
+                "auroc": 0.9614867640386403,
+                "predictions_sha256": "50a7ab8dfd3fce1321a8c07b493a8bc419d5800046dd4b371f773648484a49a3"
+            },
+            "source_test": {
+                "windows": 5346,
+                "confusion": [
+                    [
+                        2124,
+                        549
+                    ],
+                    [
+                        210,
+                        2463
+                    ]
+                ],
+                "accuracy": 0.8580246913580247,
+                "balanced_accuracy": 0.8580246913580247,
+                "auroc": 0.9379642540884593,
+                "predictions_sha256": "45c234ee2c25519f6fa8e0aa8ea15aee2b44a5519e4a0be2f45d11912c0648dd"
+            },
+            "public_test": {
+                "windows": 7128,
+                "confusion": [
+                    [
+                        3036,
+                        528
+                    ],
+                    [
+                        214,
+                        3350
+                    ]
+                ],
+                "accuracy": 0.8959034792368126,
+                "balanced_accuracy": 0.8959034792368126,
+                "auroc": 0.95315166882694,
+                "predictions_sha256": "918cc5476071def14d866c61c5c505513bca9ad97d30c221ad30bf165ef32f1c"
+            }
+        },
+        "without_highpass": {
+            "selection": {
+                "windows": 17226,
+                "confusion": [
+                    [
+                        8578,
+                        35
+                    ],
+                    [
+                        8491,
+                        122
+                    ]
+                ],
+                "accuracy": 0.5050505050505051,
+                "balanced_accuracy": 0.5050505050505051,
+                "auroc": 0.5237114940870692,
+                "predictions_sha256": "e12d914405231bd9e598c8d075a3d7742d0612ac5750e7f6608f032751085068"
+            },
+            "source_test": {
+                "windows": 5346,
+                "confusion": [
+                    [
+                        2604,
+                        69
+                    ],
+                    [
+                        2629,
+                        44
+                    ]
+                ],
+                "accuracy": 0.49532360643471757,
+                "balanced_accuracy": 0.49532360643471757,
+                "auroc": 0.5187075336927771,
+                "predictions_sha256": "2abc1e7fb3547e93a152a1d860e26694753132e9b078204f470724dc59dc1f3b"
+            },
+            "public_test": {
+                "windows": 7128,
+                "confusion": [
+                    [
+                        3560,
+                        4
+                    ],
+                    [
+                        3516,
+                        48
+                    ]
+                ],
+                "accuracy": 0.5061728395061729,
+                "balanced_accuracy": 0.5061728395061729,
+                "auroc": 0.5486249670920453,
+                "predictions_sha256": "356cc74ef3046a6d38e878b3ae38e230ba60bee50e809f66a23892d4d4313de1"
+            }
+        },
+        "without_spatial_reference": {
+            "selection": {
+                "windows": 17226,
+                "confusion": [
+                    [
+                        4746,
+                        3867
+                    ],
+                    [
+                        784,
+                        7829
+                    ]
+                ],
+                "accuracy": 0.7300011610356438,
+                "balanced_accuracy": 0.7300011610356438,
+                "auroc": 0.8282215952117504,
+                "predictions_sha256": "c14253c23f2e47497bf64e2770f9bf2784dfa006d1a6671f35ce66cdc6329875"
+            },
+            "source_test": {
+                "windows": 5346,
+                "confusion": [
+                    [
+                        1141,
+                        1532
+                    ],
+                    [
+                        188,
+                        2485
+                    ]
+                ],
+                "accuracy": 0.6782641227085672,
+                "balanced_accuracy": 0.6782641227085672,
+                "auroc": 0.7695888930456831,
+                "predictions_sha256": "d22884f0f38fd89be30699e1251e9d4240851a2c6ce14e0dd7e71a45a377b587"
+            },
+            "public_test": {
+                "windows": 7128,
+                "confusion": [
+                    [
+                        2192,
+                        1372
+                    ],
+                    [
+                        196,
+                        3368
+                    ]
+                ],
+                "accuracy": 0.7800224466891134,
+                "balanced_accuracy": 0.7800224466891134,
+                "auroc": 0.871214050027649,
+                "predictions_sha256": "1b6c72e44626ad1d10410d78f0332d2313a5db9419676cb76213ba50b085bdde"
+            }
+        },
+        "emotiv_with_bandpass": {
+            "selection": {
+                "windows": 17226,
+                "confusion": [
+                    [
+                        5708,
+                        2905
+                    ],
+                    [
+                        504,
+                        8109
+                    ]
+                ],
+                "accuracy": 0.8021014745152676,
+                "balanced_accuracy": 0.8021014745152676,
+                "auroc": 0.9137848267051515,
+                "predictions_sha256": "405eb0b8a4fa351379609a19297fe9abe273dba49626718422360a865199cbcb"
+            },
+            "source_test": {
+                "windows": 5346,
+                "confusion": [
+                    [
+                        1663,
+                        1010
+                    ],
+                    [
+                        213,
+                        2460
+                    ]
+                ],
+                "accuracy": 0.7712308267863823,
+                "balanced_accuracy": 0.7712308267863823,
+                "auroc": 0.8622061184932699,
+                "predictions_sha256": "b637a015a7b6198b4de113f62c42beb66dd4af95ca7a5a72785a3576fe4e8171"
+            },
+            "public_test": {
+                "windows": 7128,
+                "confusion": [
+                    [
+                        2261,
+                        1303
+                    ],
+                    [
+                        150,
+                        3414
+                    ]
+                ],
+                "accuracy": 0.7961560044893379,
+                "balanced_accuracy": 0.7961560044893379,
+                "auroc": 0.8935919709629024,
+                "predictions_sha256": "7dc02773f1a95d3e5e07bcc00b6865472372d47159c877adfec1da8db8dabbef"
+            }
+        },
+        "butter_1_40": {
+            "selection": {
+                "windows": 17226,
+                "confusion": [
+                    [
+                        2764,
+                        5849
+                    ],
+                    [
+                        425,
+                        8188
+                    ]
+                ],
+                "accuracy": 0.6357831185417392,
+                "balanced_accuracy": 0.6357831185417392,
+                "auroc": 0.7795310925763288,
+                "predictions_sha256": "b9745c21ab8908b4a351c2c2db4c239186091dce4cabc9fa578fb74af47701ce"
+            },
+            "source_test": {
+                "windows": 5346,
+                "confusion": [
+                    [
+                        844,
+                        1829
+                    ],
+                    [
+                        145,
+                        2528
+                    ]
+                ],
+                "accuracy": 0.6307519640852974,
+                "balanced_accuracy": 0.6307519640852974,
+                "auroc": 0.6943861163630877,
+                "predictions_sha256": "e22017a71b3735be0f33e2b369d01bd2e5dd719ec96d8f2b2e6c4971b81879be"
+            },
+            "public_test": {
+                "windows": 7128,
+                "confusion": [
+                    [
+                        1415,
+                        2149
+                    ],
+                    [
+                        120,
+                        3444
+                    ]
+                ],
+                "accuracy": 0.6816778900112234,
+                "balanced_accuracy": 0.6816778900112234,
+                "auroc": 0.7866137210740654,
+                "predictions_sha256": "72b60dcb5439c5e4291c50c5d6d374fb45ed4c2de84fd16a83c3f06383f12a1d"
+            }
+        },
+        "fir_0.5_45_with_spatial_reference": {
+            "selection": {
+                "windows": 17226,
+                "confusion": [
+                    [
+                        7858,
+                        755
+                    ],
+                    [
+                        1376,
+                        7237
+                    ]
+                ],
+                "accuracy": 0.8762916521537211,
+                "balanced_accuracy": 0.8762916521537212,
+                "auroc": 0.9504940359662772,
+                "predictions_sha256": "05d9b9996c4e08b68e05889e214d65227563f88fd291a3dd414d21bdd7282d73"
+            },
+            "source_test": {
+                "windows": 5346,
+                "confusion": [
+                    [
+                        2193,
+                        480
+                    ],
+                    [
+                        341,
+                        2332
+                    ]
+                ],
+                "accuracy": 0.8464272353161242,
+                "balanced_accuracy": 0.8464272353161242,
+                "auroc": 0.9173753860955092,
+                "predictions_sha256": "db6b4e40b7b5825e47fd9ecfc6749c088ad0ce97e13a2c38415fb6beead49923"
+            },
+            "public_test": {
+                "windows": 7128,
+                "confusion": [
+                    [
+                        3134,
+                        430
+                    ],
+                    [
+                        358,
+                        3206
+                    ]
+                ],
+                "accuracy": 0.8894500561167228,
+                "balanced_accuracy": 0.8894500561167228,
+                "auroc": 0.9451210256952868,
+                "predictions_sha256": "6cfd3a849c6652874ffa42e9e7f4daaba68230155029e4f22b032cbbd45765e5"
+            }
+        }
+    }
+}

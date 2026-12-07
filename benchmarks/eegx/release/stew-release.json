@@ -1,0 +1,902 @@
+{
+    "bundle_sha256": "f4943d2ded467d56227e03a96a2f1f39296bf9b3d5d160190d52a36393bd4194",
+    "checkpoint_sha256": "a563691c752cea8a82d48e4353a6a1e1913c64d064f7d254a1b13e6d5f5b081f",
+    "target": "STEW",
+    "system": "Linux",
+    "machine": "x86_64",
+    "torch": "2.10.0+cpu",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.5",
+    "python": "3.12.3",
+    "eeg2rep_train_windows": 21384,
+    "eeg2rep_test": {
+        "windows": 7128,
+        "confusion": [
+            [
+                1465,
+                2099
+            ],
+            [
+                106,
+                3458
+            ]
+        ],
+        "accuracy": 0.6906565656565656,
+        "balanced_accuracy": 0.6906565656565656,
+        "auroc": 0.8445888379366681,
+        "predictions_sha256": "9fdc9985601a28ab0e7a5349dfb8ae2514b54b1b3a7c5151dd6bdedaa3d6b79e"
+    },
+    "waveform_match": {
+        "matched": 28512,
+        "old_total": 28512,
+        "flat_total": 28512,
+        "unique_matches": 28512,
+        "equal_labels": 28512,
+        "test_subject_counts_on_matches": {
+            "8": 594,
+            "11": 594,
+            "14": 594,
+            "17": 594,
+            "20": 594,
+            "27": 594,
+            "28": 594,
+            "30": 594,
+            "35": 594,
+            "39": 594,
+            "41": 594,
+            "43": 594
+        },
+        "test_windows_matched": 7128
+    },
+    "monster_fold_0": {
+        "test_subjects": [
+            8,
+            11,
+            14,
+            17,
+            20,
+            27,
+            28,
+            30,
+            35,
+            39,
+            41,
+            43
+        ],
+        "windows": 7128,
+        "confusion": [
+            [
+                1465,
+                2099
+            ],
+            [
+                106,
+                3458
+            ]
+        ],
+        "accuracy": 0.6906565656565656,
+        "balanced_accuracy": 0.6906565656565656,
+        "auroc": 0.8445888379366681,
+        "predictions_sha256": "9fdc9985601a28ab0e7a5349dfb8ae2514b54b1b3a7c5151dd6bdedaa3d6b79e"
+    },
+    "monster_by_subject": {
+        "1": {
+            "windows": 594,
+            "confusion": [
+                [
+                    50,
+                    247
+                ],
+                [
+                    3,
+                    294
+                ]
+            ],
+            "accuracy": 0.5791245791245792,
+            "balanced_accuracy": 0.5791245791245792,
+            "auroc": 0.5445929553673662,
+            "predictions_sha256": "42683057e51e0bfd44b5090b6be28176d61f24a02150aa0a8d7af24b6c0aac71"
+        },
+        "2": {
+            "windows": 594,
+            "confusion": [
+                [
+                    39,
+                    258
+                ],
+                [
+                    20,
+                    277
+                ]
+            ],
+            "accuracy": 0.531986531986532,
+            "balanced_accuracy": 0.531986531986532,
+            "auroc": 0.6025462254418483,
+            "predictions_sha256": "62602fe570eb5b7f437eecfcfc230493e8557ca0c07bf6312455ce24a218e622"
+        },
+        "3": {
+            "windows": 594,
+            "confusion": [
+                [
+                    162,
+                    135
+                ],
+                [
+                    13,
+                    284
+                ]
+            ],
+            "accuracy": 0.7508417508417509,
+            "balanced_accuracy": 0.7508417508417509,
+            "auroc": 0.8930041152263374,
+            "predictions_sha256": "aac2112da1789096b91c889d478b97b8d25e5001776ab05e85852abb2f4a001a"
+        },
+        "4": {
+            "windows": 594,
+            "confusion": [
+                [
+                    133,
+                    164
+                ],
+                [
+                    40,
+                    257
+                ]
+            ],
+            "accuracy": 0.6565656565656566,
+            "balanced_accuracy": 0.6565656565656566,
+            "auroc": 0.8059495062862067,
+            "predictions_sha256": "55eb8c8410aac498cb8a13bffbc711bc9c969a2167c77d9f8f2545af83e15a5e"
+        },
+        "5": {
+            "windows": 594,
+            "confusion": [
+                [
+                    3,
+                    294
+                ],
+                [
+                    24,
+                    273
+                ]
+            ],
+            "accuracy": 0.46464646464646464,
+            "balanced_accuracy": 0.46464646464646464,
+            "auroc": 0.481991633506785,
+            "predictions_sha256": "72313fb84955825e93a36f227fc195b9a97ffb9c685d7c24f769a4a065e1177c"
+        },
+        "6": {
+            "windows": 594,
+            "confusion": [
+                [
+                    28,
+                    269
+                ],
+                [
+                    3,
+                    294
+                ]
+            ],
+            "accuracy": 0.5420875420875421,
+            "balanced_accuracy": 0.5420875420875421,
+            "auroc": 0.7266888866215465,
+            "predictions_sha256": "769bb21ad796c3e99c0335cdfc94bcec570a0e238678bffce20c35adaa10807e"
+        },
+        "7": {
+            "windows": 594,
+            "confusion": [
+                [
+                    80,
+                    217
+                ],
+                [
+                    21,
+                    276
+                ]
+            ],
+            "accuracy": 0.5993265993265994,
+            "balanced_accuracy": 0.5993265993265993,
+            "auroc": 0.7834688070378306,
+            "predictions_sha256": "7884736a763fd0de61232e9b7ccb47fa37b6d11c7e49ea38ab1b9f9f57b87f1c"
+        },
+        "8": {
+            "windows": 594,
+            "confusion": [
+                [
+                    103,
+                    194
+                ],
+                [
+                    1,
+                    296
+                ]
+            ],
+            "accuracy": 0.6717171717171717,
+            "balanced_accuracy": 0.6717171717171717,
+            "auroc": 0.8997607953836909,
+            "predictions_sha256": "4fcc9b58691e2b58fa65b49bbcc02cd9b440d5568ffe9d817e9422fe6b239d13"
+        },
+        "9": {
+            "windows": 594,
+            "confusion": [
+                [
+                    227,
+                    70
+                ],
+                [
+                    11,
+                    286
+                ]
+            ],
+            "accuracy": 0.8636363636363636,
+            "balanced_accuracy": 0.8636363636363635,
+            "auroc": 0.949137843077237,
+            "predictions_sha256": "fbd1c41298be33d3dba059eeb7147793060db009e9e048097b2672e363ec9b77"
+        },
+        "10": {
+            "windows": 594,
+            "confusion": [
+                [
+                    133,
+                    164
+                ],
+                [
+                    16,
+                    281
+                ]
+            ],
+            "accuracy": 0.696969696969697,
+            "balanced_accuracy": 0.696969696969697,
+            "auroc": 0.8780056456824135,
+            "predictions_sha256": "0d7bc32adc4ee300fbabd9f65bf48759be437270696a140e96e14746651463f1"
+        },
+        "11": {
+            "windows": 594,
+            "confusion": [
+                [
+                    197,
+                    100
+                ],
+                [
+                    25,
+                    272
+                ]
+            ],
+            "accuracy": 0.7895622895622896,
+            "balanced_accuracy": 0.7895622895622896,
+            "auroc": 0.9085240735072384,
+            "predictions_sha256": "bf28330c3d67cc501192dfbb601a359dec89bd77a139c8dc0c8768e117b7046e"
+        },
+        "12": {
+            "windows": 594,
+            "confusion": [
+                [
+                    237,
+                    60
+                ],
+                [
+                    11,
+                    286
+                ]
+            ],
+            "accuracy": 0.8804713804713805,
+            "balanced_accuracy": 0.8804713804713804,
+            "auroc": 0.9484292985976488,
+            "predictions_sha256": "2272bee37820b18134d2d42f22db64c47d431796b88611ebb33e668a77d79f6a"
+        },
+        "13": {
+            "windows": 594,
+            "confusion": [
+                [
+                    84,
+                    213
+                ],
+                [
+                    22,
+                    275
+                ]
+            ],
+            "accuracy": 0.6043771043771043,
+            "balanced_accuracy": 0.6043771043771043,
+            "auroc": 0.6713487285877857,
+            "predictions_sha256": "451394bb9ebadeb1cb4b759410495639cceef19d54cf1965d245456de2afe6de"
+        },
+        "14": {
+            "windows": 594,
+            "confusion": [
+                [
+                    2,
+                    295
+                ],
+                [
+                    8,
+                    289
+                ]
+            ],
+            "accuracy": 0.4898989898989899,
+            "balanced_accuracy": 0.4898989898989899,
+            "auroc": 0.7625355689328753,
+            "predictions_sha256": "0d20285b921e98807978f1688c26c43526557437bc544d5cdd85752afd7dbe8e"
+        },
+        "15": {
+            "windows": 594,
+            "confusion": [
+                [
+                    11,
+                    286
+                ],
+                [
+                    8,
+                    289
+                ]
+            ],
+            "accuracy": 0.5050505050505051,
+            "balanced_accuracy": 0.5050505050505051,
+            "auroc": 0.6853325624369396,
+            "predictions_sha256": "3d2f17d4b9e4bb0f502d45c101b3d6bb8af0ed492289f954275e15157bd7b450"
+        },
+        "16": {
+            "windows": 594,
+            "confusion": [
+                [
+                    80,
+                    217
+                ],
+                [
+                    30,
+                    267
+                ]
+            ],
+            "accuracy": 0.5841750841750841,
+            "balanced_accuracy": 0.5841750841750841,
+            "auroc": 0.742452584203426,
+            "predictions_sha256": "faab289cd075c4ca5cc03bc94186fd256ba5a0842c49b44fd6611f25f84abd9d"
+        },
+        "17": {
+            "windows": 594,
+            "confusion": [
+                [
+                    174,
+                    123
+                ],
+                [
+                    14,
+                    283
+                ]
+            ],
+            "accuracy": 0.7693602693602694,
+            "balanced_accuracy": 0.7693602693602694,
+            "auroc": 0.8877212075865275,
+            "predictions_sha256": "79cc35e4b982b631c1d9e28a24be0cd235b733063315828153f391ce4f69d1ce"
+        },
+        "18": {
+            "windows": 594,
+            "confusion": [
+                [
+                    136,
+                    161
+                ],
+                [
+                    16,
+                    281
+                ]
+            ],
+            "accuracy": 0.702020202020202,
+            "balanced_accuracy": 0.702020202020202,
+            "auroc": 0.8184085524152864,
+            "predictions_sha256": "3fbe10adeadf1ca298277c4d06a2394540470c9f36610d6cc2ba6068bd70fdf5"
+        },
+        "19": {
+            "windows": 594,
+            "confusion": [
+                [
+                    87,
+                    210
+                ],
+                [
+                    5,
+                    292
+                ]
+            ],
+            "accuracy": 0.6380471380471381,
+            "balanced_accuracy": 0.638047138047138,
+            "auroc": 0.9328980036050744,
+            "predictions_sha256": "edde95a5ebe460700713e0260e0df497c5203f02f89a64fccf55964b836b9114"
+        },
+        "20": {
+            "windows": 594,
+            "confusion": [
+                [
+                    33,
+                    264
+                ],
+                [
+                    3,
+                    294
+                ]
+            ],
+            "accuracy": 0.5505050505050505,
+            "balanced_accuracy": 0.5505050505050505,
+            "auroc": 0.8429071863415297,
+            "predictions_sha256": "eb7c227a4cc1f4202b980efbc33418363fee7c2093ae65dfd096e96dd5836724"
+        },
+        "21": {
+            "windows": 594,
+            "confusion": [
+                [
+                    20,
+                    277
+                ],
+                [
+                    17,
+                    280
+                ]
+            ],
+            "accuracy": 0.5050505050505051,
+            "balanced_accuracy": 0.5050505050505051,
+            "auroc": 0.7012209638472264,
+            "predictions_sha256": "969c7d0199aa51835f5ca20da3060fb6a622f34d33947bd1bff8225e1b9ec27c"
+        },
+        "22": {
+            "windows": 594,
+            "confusion": [
+                [
+                    240,
+                    57
+                ],
+                [
+                    6,
+                    291
+                ]
+            ],
+            "accuracy": 0.8939393939393939,
+            "balanced_accuracy": 0.8939393939393939,
+            "auroc": 0.9817365574941331,
+            "predictions_sha256": "03fc48beef6ac302fcf9529ce7ae8e2945a5db0a12f441281478974791c90803"
+        },
+        "23": {
+            "windows": 594,
+            "confusion": [
+                [
+                    138,
+                    159
+                ],
+                [
+                    1,
+                    296
+                ]
+            ],
+            "accuracy": 0.7306397306397306,
+            "balanced_accuracy": 0.7306397306397306,
+            "auroc": 0.9343831128342913,
+            "predictions_sha256": "48060fcb05cc6eb7e9df3ec7e50fb06050fee2a3e3d46a4c0f9fe74446093d97"
+        },
+        "24": {
+            "windows": 594,
+            "confusion": [
+                [
+                    173,
+                    124
+                ],
+                [
+                    5,
+                    292
+                ]
+            ],
+            "accuracy": 0.7828282828282829,
+            "balanced_accuracy": 0.7828282828282829,
+            "auroc": 0.9606162636465666,
+            "predictions_sha256": "1ad7642a6c333cfd584ce9c904d99a4936160ddb8b93b41e4e2e1fc8c0a173f4"
+        },
+        "25": {
+            "windows": 594,
+            "confusion": [
+                [
+                    53,
+                    244
+                ],
+                [
+                    8,
+                    289
+                ]
+            ],
+            "accuracy": 0.5757575757575758,
+            "balanced_accuracy": 0.5757575757575758,
+            "auroc": 0.803223027128751,
+            "predictions_sha256": "32759342153132cbd6db00314fa497a5a2c07168224ab129b12a9a167a7a02b9"
+        },
+        "26": {
+            "windows": 594,
+            "confusion": [
+                [
+                    38,
+                    259
+                ],
+                [
+                    22,
+                    275
+                ]
+            ],
+            "accuracy": 0.5269360269360269,
+            "balanced_accuracy": 0.5269360269360269,
+            "auroc": 0.7020485437993855,
+            "predictions_sha256": "fbf38dd4cb0d9e5f72df41dad4302278a58e8e1628db3a3bff316348bc6e3a14"
+        },
+        "27": {
+            "windows": 594,
+            "confusion": [
+                [
+                    171,
+                    126
+                ],
+                [
+                    8,
+                    289
+                ]
+            ],
+            "accuracy": 0.7744107744107744,
+            "balanced_accuracy": 0.7744107744107744,
+            "auroc": 0.9036266140643245,
+            "predictions_sha256": "e2e5b45a7f7830bbeacbe45bf324054b15d9cad5ee89d6a58b9461005a9696d6"
+        },
+        "28": {
+            "windows": 594,
+            "confusion": [
+                [
+                    27,
+                    270
+                ],
+                [
+                    20,
+                    277
+                ]
+            ],
+            "accuracy": 0.5117845117845118,
+            "balanced_accuracy": 0.5117845117845118,
+            "auroc": 0.5018648890702763,
+            "predictions_sha256": "d4985471d0b34249bded47b8c1f5663bfb2767ff666cc55bb837c7d7300ab6dc"
+        },
+        "29": {
+            "windows": 594,
+            "confusion": [
+                [
+                    98,
+                    199
+                ],
+                [
+                    11,
+                    286
+                ]
+            ],
+            "accuracy": 0.6464646464646465,
+            "balanced_accuracy": 0.6464646464646464,
+            "auroc": 0.8145087235996327,
+            "predictions_sha256": "53b89e5fd209911fce90a77ff9b973d23ae7d409267267b56ba5f0242ad0f355"
+        },
+        "30": {
+            "windows": 594,
+            "confusion": [
+                [
+                    244,
+                    53
+                ],
+                [
+                    2,
+                    295
+                ]
+            ],
+            "accuracy": 0.9074074074074074,
+            "balanced_accuracy": 0.9074074074074074,
+            "auroc": 0.9840265732521625,
+            "predictions_sha256": "9b232eca533215995074b51dac7cfb2f93be0ccf1014af9e7afb1ee412462038"
+        },
+        "31": {
+            "windows": 594,
+            "confusion": [
+                [
+                    105,
+                    192
+                ],
+                [
+                    18,
+                    279
+                ]
+            ],
+            "accuracy": 0.6464646464646465,
+            "balanced_accuracy": 0.6464646464646465,
+            "auroc": 0.8579056558854539,
+            "predictions_sha256": "28bbde1cf3ea3c3b48824da872d09861b31d45d3672427be5cd376fb18f59c08"
+        },
+        "32": {
+            "windows": 594,
+            "confusion": [
+                [
+                    101,
+                    196
+                ],
+                [
+                    34,
+                    263
+                ]
+            ],
+            "accuracy": 0.6127946127946128,
+            "balanced_accuracy": 0.6127946127946128,
+            "auroc": 0.737033636023535,
+            "predictions_sha256": "af4b6c43d1d9afcce0fd3e2ac46a5770620c9895044c3a962f73f787ca24f6f7"
+        },
+        "33": {
+            "windows": 594,
+            "confusion": [
+                [
+                    106,
+                    191
+                ],
+                [
+                    12,
+                    285
+                ]
+            ],
+            "accuracy": 0.6582491582491582,
+            "balanced_accuracy": 0.6582491582491582,
+            "auroc": 0.812037320454829,
+            "predictions_sha256": "a9b5ff4bfbc00490c62d82a7d0fdf9cd87556f0c5826bc076560408690b02ff6"
+        },
+        "34": {
+            "windows": 594,
+            "confusion": [
+                [
+                    98,
+                    199
+                ],
+                [
+                    33,
+                    264
+                ]
+            ],
+            "accuracy": 0.6094276094276094,
+            "balanced_accuracy": 0.6094276094276094,
+            "auroc": 0.7670872586697502,
+            "predictions_sha256": "7720adc05a611f3b9425f2363104f2a94e864e51f537b2abe53858195c6a62d8"
+        },
+        "35": {
+            "windows": 594,
+            "confusion": [
+                [
+                    57,
+                    240
+                ],
+                [
+                    1,
+                    296
+                ]
+            ],
+            "accuracy": 0.5942760942760943,
+            "balanced_accuracy": 0.5942760942760943,
+            "auroc": 0.8193098209933226,
+            "predictions_sha256": "e444c90b445f405a0e2be42924f1e7485b5f26a6fcea64140c178f1c3da10159"
+        },
+        "36": {
+            "windows": 594,
+            "confusion": [
+                [
+                    63,
+                    234
+                ],
+                [
+                    8,
+                    289
+                ]
+            ],
+            "accuracy": 0.5925925925925926,
+            "balanced_accuracy": 0.5925925925925926,
+            "auroc": 0.754673559387364,
+            "predictions_sha256": "cdc6d6abeb025cd3b0ecd6dbb4344d72465f39384878163eaf2d29b235a6e12e"
+        },
+        "37": {
+            "windows": 594,
+            "confusion": [
+                [
+                    0,
+                    297
+                ],
+                [
+                    0,
+                    297
+                ]
+            ],
+            "accuracy": 0.5,
+            "balanced_accuracy": 0.5,
+            "auroc": 0.7133852554727975,
+            "predictions_sha256": "7ed9b5454366d6a505803c8a19e653d31c0fe10939b90c543236c020de03fcff"
+        },
+        "38": {
+            "windows": 594,
+            "confusion": [
+                [
+                    14,
+                    283
+                ],
+                [
+                    11,
+                    286
+                ]
+            ],
+            "accuracy": 0.5050505050505051,
+            "balanced_accuracy": 0.505050505050505,
+            "auroc": 0.6504211588386672,
+            "predictions_sha256": "f303fedeca9df087386cd1b20175b138859363892c94edbdeefc1c8422a43481"
+        },
+        "39": {
+            "windows": 594,
+            "confusion": [
+                [
+                    55,
+                    242
+                ],
+                [
+                    12,
+                    285
+                ]
+            ],
+            "accuracy": 0.5723905723905723,
+            "balanced_accuracy": 0.5723905723905723,
+            "auroc": 0.8247457742407238,
+            "predictions_sha256": "2c3e3d211d8b4d5a35dbcb106d5f59ac271cd9b1cd62919be8385707efe65de5"
+        },
+        "40": {
+            "windows": 594,
+            "confusion": [
+                [
+                    66,
+                    231
+                ],
+                [
+                    18,
+                    279
+                ]
+            ],
+            "accuracy": 0.5808080808080808,
+            "balanced_accuracy": 0.5808080808080809,
+            "auroc": 0.8027752270176512,
+            "predictions_sha256": "ae5c9498f72549ea3e9c0a5cce7e2b50ca99bae52af416e057e19efdf6c147be"
+        },
+        "41": {
+            "windows": 594,
+            "confusion": [
+                [
+                    258,
+                    39
+                ],
+                [
+                    2,
+                    295
+                ]
+            ],
+            "accuracy": 0.930976430976431,
+            "balanced_accuracy": 0.930976430976431,
+            "auroc": 0.9960094774909589,
+            "predictions_sha256": "110c3c85e679d793f52962c84d14a5cbca759acc5daee0ed611a249935382858"
+        },
+        "42": {
+            "windows": 594,
+            "confusion": [
+                [
+                    140,
+                    157
+                ],
+                [
+                    9,
+                    288
+                ]
+            ],
+            "accuracy": 0.7205387205387206,
+            "balanced_accuracy": 0.7205387205387206,
+            "auroc": 0.8364679341110318,
+            "predictions_sha256": "da81fef73ea05109d37defb16499def4830e2c8974f3c971933a6177c87c5823"
+        },
+        "43": {
+            "windows": 594,
+            "confusion": [
+                [
+                    144,
+                    153
+                ],
+                [
+                    10,
+                    287
+                ]
+            ],
+            "accuracy": 0.7255892255892256,
+            "balanced_accuracy": 0.7255892255892256,
+            "auroc": 0.9066081692344318,
+            "predictions_sha256": "bf86ca13fb5adeac9738ee6955e0aac86fd5a06c9376bf04cd0c5c33b4b98607"
+        },
+        "44": {
+            "windows": 594,
+            "confusion": [
+                [
+                    69,
+                    228
+                ],
+                [
+                    21,
+                    276
+                ]
+            ],
+            "accuracy": 0.5808080808080808,
+            "balanced_accuracy": 0.5808080808080808,
+            "auroc": 0.7684816742055799,
+            "predictions_sha256": "0b336e7c23f77457764a41c08bec7ff92a8687dac81b29f2db0bad29e8975b38"
+        },
+        "45": {
+            "windows": 594,
+            "confusion": [
+                [
+                    276,
+                    21
+                ],
+                [
+                    1,
+                    296
+                ]
+            ],
+            "accuracy": 0.9629629629629629,
+            "balanced_accuracy": 0.962962962962963,
+            "auroc": 0.9894228480087066,
+            "predictions_sha256": "b727a466e7622ec464244fc031a2eed497c84480fe0907655c9781e622fd4a30"
+        },
+        "46": {
+            "windows": 594,
+            "confusion": [
+                [
+                    100,
+                    197
+                ],
+                [
+                    2,
+                    295
+                ]
+            ],
+            "accuracy": 0.664983164983165,
+            "balanced_accuracy": 0.664983164983165,
+            "auroc": 0.8748086929905112,
+            "predictions_sha256": "7993643668626cdb414a24a74688b277695b9caf535df3c1efdb23bdb305be69"
+        },
+        "47": {
+            "windows": 594,
+            "confusion": [
+                [
+                    20,
+                    277
+                ],
+                [
+                    10,
+                    287
+                ]
+            ],
+            "accuracy": 0.5168350168350169,
+            "balanced_accuracy": 0.5168350168350169,
+            "auroc": 0.5412939722704032,
+            "predictions_sha256": "eb0a7ab74eb2af98622a5ca2723fc50b7fe995cc70d35344bb2b2c70e44f5c50"
+        },
+        "48": {
+            "windows": 594,
+            "confusion": [
+                [
+                    45,
+                    252
+                ],
+                [
+                    24,
+                    273
+                ]
+            ],
+            "accuracy": 0.5353535353535354,
+            "balanced_accuracy": 0.5353535353535354,
+            "auroc": 0.6090194878073667,
+            "predictions_sha256": "bd1805b8e926cb11f6781e4bba2fae6da4aef8bfd1d089c5b25c70a49edb7149"
+        }
+    },
+    "minimum_nine_subject_true_positives": 2419,
+    "complete_catalog_match": true
+}

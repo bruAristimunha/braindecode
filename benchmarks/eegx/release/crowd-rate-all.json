@@ -1,0 +1,314 @@
+{
+    "windows": 12400,
+    "windows_by_subject": {
+        "0": 953,
+        "1": 954,
+        "2": 955,
+        "3": 955,
+        "4": 953,
+        "5": 952,
+        "6": 955,
+        "7": 954,
+        "8": 953,
+        "9": 955,
+        "10": 953,
+        "11": 953,
+        "12": 955
+    },
+    "counts_by_subject_closed_open": {
+        "0": [
+            476,
+            477
+        ],
+        "1": [
+            477,
+            477
+        ],
+        "2": [
+            478,
+            477
+        ],
+        "3": [
+            477,
+            478
+        ],
+        "4": [
+            476,
+            477
+        ],
+        "5": [
+            476,
+            476
+        ],
+        "6": [
+            477,
+            478
+        ],
+        "7": [
+            477,
+            477
+        ],
+        "8": [
+            476,
+            477
+        ],
+        "9": [
+            477,
+            478
+        ],
+        "10": [
+            476,
+            477
+        ],
+        "11": [
+            476,
+            477
+        ],
+        "12": [
+            478,
+            477
+        ]
+    },
+    "results": {
+        "emotiv_30": {
+            "all_other_reference": {
+                "train_subjects": [
+                    0,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11
+                ],
+                "test_subjects": [
+                    1,
+                    12
+                ],
+                "torch": "1.9.1+cpu",
+                "sklearn": "1.5.2",
+                "scipy": "1.13.1",
+                "numpy": "1.26.4",
+                "python": "3.9.23",
+                "device": "cpu",
+                "checkpoint_sha256": "48b3bd9821267fbb607f59c53d069f2c2075be72eebd6fe7dbb43f7c6994abf2",
+                "readout_sha256": "70750ac1984d219ee5609be1e1bdcf761394257b54e168d61d20fc158d4c0adf",
+                "windows": 1909,
+                "confusion": [
+                    [
+                        836,
+                        119
+                    ],
+                    [
+                        107,
+                        847
+                    ]
+                ],
+                "accuracy": 0.8816134101623887,
+                "auroc": 0.9445004225800433,
+                "balanced_accuracy": 0.8816166705083034
+            },
+            "common_reference": {
+                "train_subjects": [
+                    0,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8
+                ],
+                "test_subjects": [
+                    1,
+                    12
+                ],
+                "torch": "1.9.1+cpu",
+                "sklearn": "1.5.2",
+                "scipy": "1.13.1",
+                "numpy": "1.26.4",
+                "python": "3.9.23",
+                "device": "cpu",
+                "checkpoint_sha256": "48b3bd9821267fbb607f59c53d069f2c2075be72eebd6fe7dbb43f7c6994abf2",
+                "readout_sha256": "92254eb2f63ab8309dd495f22ae97f057e4b53c05335d017307d2e9d1707e1ed",
+                "windows": 1909,
+                "confusion": [
+                    [
+                        846,
+                        109
+                    ],
+                    [
+                        111,
+                        843
+                    ]
+                ],
+                "accuracy": 0.8847564169722367,
+                "auroc": 0.9497096820222376,
+                "balanced_accuracy": 0.884755836543844
+            },
+            "common_bundled": {
+                "train_subjects": [
+                    0,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8
+                ],
+                "test_subjects": [
+                    9,
+                    10,
+                    11
+                ],
+                "torch": "1.9.1+cpu",
+                "sklearn": "1.5.2",
+                "scipy": "1.13.1",
+                "numpy": "1.26.4",
+                "python": "3.9.23",
+                "device": "cpu",
+                "checkpoint_sha256": "48b3bd9821267fbb607f59c53d069f2c2075be72eebd6fe7dbb43f7c6994abf2",
+                "readout_sha256": "92254eb2f63ab8309dd495f22ae97f057e4b53c05335d017307d2e9d1707e1ed",
+                "windows": 2861,
+                "confusion": [
+                    [
+                        1060,
+                        369
+                    ],
+                    [
+                        873,
+                        559
+                    ]
+                ],
+                "accuracy": 0.5658860538273331,
+                "auroc": 0.6625780422297891,
+                "balanced_accuracy": 0.5660702976257961
+            }
+        },
+        "without_spatial_reference": {
+            "all_other_reference": {
+                "train_subjects": [
+                    0,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11
+                ],
+                "test_subjects": [
+                    1,
+                    12
+                ],
+                "torch": "1.9.1+cpu",
+                "sklearn": "1.5.2",
+                "scipy": "1.13.1",
+                "numpy": "1.26.4",
+                "python": "3.9.23",
+                "device": "cpu",
+                "checkpoint_sha256": "48b3bd9821267fbb607f59c53d069f2c2075be72eebd6fe7dbb43f7c6994abf2",
+                "readout_sha256": "ae4ccd0b4f3e9c82f8eee3c5cbf262ac8de339bbcc13f0a57b959ca3ac5c20be",
+                "windows": 1909,
+                "confusion": [
+                    [
+                        688,
+                        267
+                    ],
+                    [
+                        155,
+                        799
+                    ]
+                ],
+                "accuracy": 0.7789418543740179,
+                "auroc": 0.8511892609788491,
+                "balanced_accuracy": 0.7789725268091365
+            },
+            "common_reference": {
+                "train_subjects": [
+                    0,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8
+                ],
+                "test_subjects": [
+                    1,
+                    12
+                ],
+                "torch": "1.9.1+cpu",
+                "sklearn": "1.5.2",
+                "scipy": "1.13.1",
+                "numpy": "1.26.4",
+                "python": "3.9.23",
+                "device": "cpu",
+                "checkpoint_sha256": "48b3bd9821267fbb607f59c53d069f2c2075be72eebd6fe7dbb43f7c6994abf2",
+                "readout_sha256": "88ab39874f23034445e65a6db58cff3458fee5e1aff1164100d84eb7fe724b7e",
+                "windows": 1909,
+                "confusion": [
+                    [
+                        762,
+                        193
+                    ],
+                    [
+                        179,
+                        775
+                    ]
+                ],
+                "accuracy": 0.8051335777894185,
+                "auroc": 0.8655558848387062,
+                "balanced_accuracy": 0.8051373659543175
+            },
+            "common_bundled": {
+                "train_subjects": [
+                    0,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8
+                ],
+                "test_subjects": [
+                    9,
+                    10,
+                    11
+                ],
+                "torch": "1.9.1+cpu",
+                "sklearn": "1.5.2",
+                "scipy": "1.13.1",
+                "numpy": "1.26.4",
+                "python": "3.9.23",
+                "device": "cpu",
+                "checkpoint_sha256": "48b3bd9821267fbb607f59c53d069f2c2075be72eebd6fe7dbb43f7c6994abf2",
+                "readout_sha256": "88ab39874f23034445e65a6db58cff3458fee5e1aff1164100d84eb7fe724b7e",
+                "windows": 2861,
+                "confusion": [
+                    [
+                        892,
+                        537
+                    ],
+                    [
+                        791,
+                        641
+                    ]
+                ],
+                "accuracy": 0.5358266340440405,
+                "auroc": 0.6179977012482847,
+                "balanced_accuracy": 0.5359192172515843
+            }
+        }
+    }
+}
